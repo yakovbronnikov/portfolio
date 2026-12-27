@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Яков Бронников · Product designer</title>
+<meta name="description" content="Яков Бронников — product designer с бэкграундом во фронтенде и AI-native подходом. Кейсы в бизнес-банкинге, DeFi-кредитовании и платёжных страницах.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="canonical" href="https://yakovbronnikov.com/ru/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Яков Бронников · Product designer">
+<meta property="og:description" content="Яков Бронников — product designer с бэкграундом во фронтенде и AI-native подходом. Кейсы в бизнес-банкинге, DeFi-кредитовании и платёжных страницах.">
+<meta property="og:url" content="https://yakovbronnikov.com/ru/">
+<meta property="og:image" content="https://yakovbronnikov.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Яков Бронников, product designer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/geist-cyrillic.woff2" as="font" type="font/woff2" crossorigin=""><link rel="preload" href="../fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/geist-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../img/portrait-768.avif" as="image" type="image/avif" imagesrcset="img/portrait-480.avif 480w, img/portrait-768.avif 768w" imagesizes="(max-width: 600px) calc(68vw - 22px), (max-width: 980px) 372px, min(30vw, 381px)" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yakov Bronnikov","jobTitle":"Product designer","address":{"@type":"PostalAddress","addressLocality":"Belgrade","addressCountry":"RS"},"sameAs":["https://www.linkedin.com/in/yakovbronnikov/","https://t.me/yakovbronnikov","https://dribbble.com/yakovbronnikov"]}</script>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+<link rel="alternate" hreflang="en" href="https://yakovbronnikov.com/">
+<link rel="alternate" hreflang="ru" href="https://yakovbronnikov.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://yakovbronnikov.com/">
+</head>
+<body>
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="lens" filterunits="userSpaceOnUse" x="0" y="0" width="1440" height="80" color-interpolation-filters="sRGB">
+    <!-- grey ramps: across the width, and u² down the height (0 at the lens' lower edge, 1 at the top) -->
+    <feimage id="lens-x" x="0" y="0" width="1440" height="80" preserveaspectratio="none" result="rx"></feimage>
+    <feimage id="lens-y" x="0" y="0" width="1440" height="80" preserveaspectratio="none" result="ry"></feimage>
+    <!-- sideways: away from the centre on both sides, like water over a weir.
+         .5 + ry·(rx − .5) keeps alpha at 1 through every step, then a linear ramp sets the strength -->
+    <fecomposite in="rx" in2="ry" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="p"></fecomposite>
+    <fecomposite in="p" in2="ry" operator="arithmetic" k1="0" k2="1" k3="-.5" k4=".5" result="c"></fecomposite>
+    <fecomponenttransfer in="c" result="dxg"><fefuncr id="lens-k" type="linear" slope=".48" intercept=".26"></fefuncr></fecomponenttransfer>
+    <fecolormatrix in="dxg" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 1" result="dx"></fecolormatrix>
+    <!-- downward pull: a vertical stretch that grows toward the top -->
+    <fecomponenttransfer in="ry" result="dyg"><fefuncg id="lens-dy" type="linear" slope=".27" intercept=".5"></fefuncg></fecomponenttransfer>
+    <fecolormatrix in="dyg" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 0 1" result="dy"></fecolormatrix>
+    <fecomposite in="dx" in2="dy" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="map"></fecomposite>
+    <fedisplacementmap in="SourceGraphic" in2="map" scale="120" xchannelselector="R" ychannelselector="G" result="bent"></fedisplacementmap>
+    <fegaussianblur in="bent" stddeviation="0 .6"></fegaussianblur>
+  </filter>
+</svg>
+<div class="fog" aria-hidden="true"></div>
+<div class="hdr-fade" aria-hidden="true"></div>
+<header class="hdr">
+  <div class="hdr-in" data-blur style="--d:.1s">
+    <a class="brand" href="#top" aria-label="Yakov Bronnikov, наверх">Yakov Bronnikov</a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#work" aria-label="Работы" data-scramble>Работы</a>
+      <a href="#about" aria-label="О себе" data-scramble>О себе</a>
+      <a href="#contacts" aria-label="Контакты" data-scramble>Контакты</a>
+      <a class="lang-link" href="../" hreflang="en" lang="en" data-lang-link data-lang-target="../">EN</a>
+    </nav>
+    <button class="theme-tg" type="button" aria-label="Светлая тема" aria-pressed="false"><svg viewbox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.1"></circle><path d="M8 1.6a6.4 6.4 0 0 0 0 12.8z" fill="currentColor"></path></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas class="bokeh bokeh-back" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <dl class="meta meta-l">
+        <div data-blur style="--d:.25s"><dt class="mono">Статус</dt><dd>Открыт к предложениям</dd></div>
+      </dl>
+
+      <div class="frame" id="frame">
+        <picture><source type="image/avif" srcset="../img/portrait-480.avif 480w, ../img/portrait-768.avif 768w" sizes="(max-width: 600px) calc(68vw - 22px), (max-width: 980px) 372px, min(30vw, 381px)"><img src="../img/portrait-768.webp" alt="Портрет Якова Бронникова" width="768" height="768" fetchpriority="high" decoding="async"></source></picture>
+        <canvas aria-hidden="true"></canvas>
+      </div>
+
+      <dl class="meta meta-r">
+        <div data-blur style="--d:.32s"><dt class="mono">Роль</dt><dd>AI Product Designer</dd></div>
+      </dl>
+
+      <div class="lede">
+        <h1 class="statement" data-words style="--d:.55s"><span class="muted">Привет, я Яков.</span> Product designer с бэкграундом во Frontend и AI-native подходом</h1>
+        <div class="links" data-blur style="--d:1.2s">
+          <a class="btn btn-solid" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Telegram"><span class="btn-l" data-scramble aria-hidden="true">Telegram</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+          <a class="btn" href="https://www.linkedin.com/in/yakovbronnikov/" target="_blank" rel="noopener" aria-label="LinkedIn"><span class="btn-l" data-scramble aria-hidden="true">LinkedIn</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+        </div>
+      </div>
+    </div>
+    <canvas class="bokeh bokeh-front" aria-hidden="true"></canvas>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <header class="work-head">
+        <p class="work-k mono" data-rv>Избранные работы</p>
+        <h2 class="work-title" id="work-title" data-rv>Работы</h2>
+        <p class="work-note" data-rv style="--d:.12s">Пять продуктов за последние пять лет: бизнес-банкинг, суперприложение, DeFi, платежи и гейминг. Полные кейсы уже в пути.</p>
+      </header>
+
+      <ol class="projects">
+        <li class="proj" id="unlimit-accounts" data-case="unlimit-accounts">
+          <div class="proj-info">
+            <p class="proj-meta mono" data-rv><span>Unlimit</span><span>2025–2026</span><span>Web, iOS, Android</span></p>
+            <h3 class="proj-title" data-rv style="--d:.06s">Unlimit Accounts</h3>
+            <div class="proj-body">
+              <p class="proj-lede" data-rv style="--d:.12s">Бизнес-банк для B2B-клиентов Unlimit: мультивалютные счета и карты, платежи, требующие двух подписей, получатели и шаблоны.</p>
+              <div class="proj-cta" data-rv style="--d:.22s"><button type="button" class="btn btn-fwd" aria-label="Кейс: Unlimit Accounts"><span class="btn-l" data-scramble aria-hidden="true">Кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button></div>
+            </div>
+          </div>
+          <figure class="proj-media" data-rv style="--d:.1s"><img srcset="../img/accounts-800.webp 800w, ../img/accounts-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(46vw, 662px)" src="../img/accounts-1440.webp" alt="Unlimit Accounts: веб-дашборд с балансами, картами и транзакциями, карточный платёж в процессе и экран карты на мобильном" width="1440" height="960" loading="lazy" decoding="async"></figure>
+        </li>
+
+        <li class="proj" id="kaspi-cinema" data-case="kaspi-cinema">
+          <div class="proj-info">
+            <p class="proj-meta mono" data-rv><span>Kaspi.kz</span><span>2026</span><span>Мобильное приложение</span></p>
+            <h3 class="proj-title" data-rv style="--d:.06s">Cinema Tickets</h3>
+            <div class="proj-body">
+              <p class="proj-lede" data-rv style="--d:.12s">Билеты в кино и на мероприятия внутри суперприложения Kaspi.kz: от анализа конкурентов и интервью до пользовательского сценария, который заканчивается QR-кодом у входа.</p>
+              <div class="proj-cta" data-rv style="--d:.22s"><button type="button" class="btn btn-fwd" aria-label="Кейс: Cinema Tickets"><span class="btn-l" data-scramble aria-hidden="true">Кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button></div>
+            </div>
+          </div>
+          <figure class="proj-media" data-rv style="--d:.1s"><img srcset="../img/kaspi-800.webp 800w, ../img/kaspi-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(46vw, 662px)" src="../img/kaspi-1440.webp" alt="Cinema Tickets в Kaspi.kz: список сервисов, афиша фильмов, оплата, напоминание в чате, билет с QR-кодом, мои билеты, страница фильма и подтверждение покупки" width="1440" height="960" loading="lazy" decoding="async"></figure>
+        </li>
+
+        <li class="proj" id="stable-lending" data-case="stable-lending">
+          <div class="proj-info">
+            <p class="proj-meta mono" data-rv><span>Stable.com</span><span>2026</span><span>Web</span></p>
+            <h3 class="proj-title" data-rv style="--d:.06s">Lending Protocol</h3>
+            <div class="proj-body">
+              <p class="proj-lede" data-rv style="--d:.12s">Фронтенд для Aave v3: положить стейблкоины под процент или взять заём под крипто-залог и следить за здоровьем кредита.</p>
+              <div class="proj-cta" data-rv style="--d:.22s"><button type="button" class="btn btn-fwd" aria-label="Кейс: Lending Protocol"><span class="btn-l" data-scramble aria-hidden="true">Кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button></div>
+            </div>
+          </div>
+          <figure class="proj-media" data-rv style="--d:.1s"><img srcset="../img/stable-800.webp 800w, ../img/stable-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(46vw, 662px)" src="../img/stable-1440.webp" alt="Lending Protocol: обзор займа, новый заём со здоровьем кредита и успешный заём" width="1440" height="960" loading="lazy" decoding="async"></figure>
+        </li>
+
+        <li class="proj" id="payment-pages" data-case="payment-pages">
+          <div class="proj-info">
+            <p class="proj-meta mono" data-rv><span>Unlimit</span><span>2022–2025</span><span>Web</span></p>
+            <h3 class="proj-title" data-rv style="--d:.06s">Payment Pages</h3>
+            <div class="proj-body">
+              <p class="proj-lede" data-rv style="--d:.12s">Хостируемый чекаут для эквайринга Unlimit. Мерчанты принимают платежи по всему миру тысячами способов — от карт до PIX.</p>
+              <p class="proj-note" data-rv style="--d:.18s">Продукт начинался как API-first, а чекаут оставляли мерчантам. Небольшим мерчантам нужен был готовый интерфейс, и мы его сделали.</p>
+              <div class="proj-cta" data-rv style="--d:.22s"><button type="button" class="btn btn-fwd" aria-label="Кейс: Payment Pages"><span class="btn-l" data-scramble aria-hidden="true">Кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button></div>
+            </div>
+          </div>
+          <figure class="proj-media" data-rv style="--d:.1s"><img srcset="../img/payments-800.webp 800w, ../img/payments-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(46vw, 662px)" src="../img/payments-1440.webp" alt="Payment Pages: экраны чекаута для карт, MB WAY, Nequi, PayAttitude и PIX, с деталями заказа и страницей успеха" width="1440" height="960" loading="lazy" decoding="async"></figure>
+        </li>
+
+        <li class="proj" id="paysuper-dashboard" data-case="paysuper-dashboard">
+          <div class="proj-info">
+            <p class="proj-meta mono" data-rv><span>PaySuper</span><span>2021</span><span>Web</span></p>
+            <h3 class="proj-title" data-rv style="--d:.06s">Merchant Dashboard</h3>
+            <div class="proj-body">
+              <p class="proj-lede" data-rv style="--d:.12s">Панель мерчанта для игровой платёжной платформы, где разработчик игры может проследить каждый доллар от покупки игроком до выплаты.</p>
+              <div class="proj-cta" data-rv style="--d:.22s"><button type="button" class="btn btn-fwd" aria-label="Кейс: Merchant Dashboard"><span class="btn-l" data-scramble aria-hidden="true">Кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button></div>
+            </div>
+          </div>
+          <figure class="proj-media" data-rv style="--d:.1s"><img srcset="../img/paysuper-800.webp 800w, ../img/paysuper-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(46vw, 662px)" src="../img/paysuper-1440.webp" alt="Панель мерчанта PaySuper: валовая выручка с НДС, тренды транзакций и ARPU, график выручки, топ проектов и топ стран, а сверху карточка транзакции и карточка подписки" width="1440" height="960" loading="lazy" decoding="async"></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-label="О себе">
+    <div class="wrap">
+      <p class="about-text" data-scrub>Лучшие идеи редко приходят за столом. Они появляются в движении, на незнакомых улицах, в тишине после долгого дня на улице. Я продолжаю оставлять для них место.</p>
+    </div>
+  </section>
+
+  <section class="interests" id="interests" aria-labelledby="interests-title">
+    <div class="wrap interests-grid">
+      <div class="interests-copy">
+        <h2 class="interests-title" id="interests-title" data-rv>Следите за мной.</h2>
+        <p class="interests-note" data-rv style="--d:.08s">В свободное время я бегаю, катаюсь, хожу в походы и путешествую, а камера всегда под рукой. Моменты, которые попадают в кадр, оказываются в Instagram.</p>
+        <div class="interests-cta" data-rv style="--d:.16s"><a class="btn btn-solid" href="https://www.instagram.com/yakovbronnikov/" target="_blank" rel="noopener" aria-label="Instagram"><span class="btn-l" data-scramble aria-hidden="true">Instagram</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a></div>
+      </div>
+      <div class="gal" data-rv>
+        <figure class="gal-item"><img srcset="../img/skiing-480.webp 480w, ../img/skiing-768.webp 768w" sizes="(max-width: 600px) 60vw, (max-width: 980px) 47vw, min(30vw, 420px)" src="../img/skiing-768.webp" alt="Яков в горнолыжной экипировке поправляет очки среди заснеженных ёлок" width="768" height="1024" loading="lazy" decoding="async"><figcaption><span class="mono gal-n">01</span><span class="mono gal-t">Горные лыжи</span></figcaption></figure>
+        <figure class="gal-item"><img srcset="../img/cycling-240.webp 240w, ../img/cycling-480.webp 480w" sizes="(max-width: 600px) 30vw, (max-width: 980px) 23vw, min(15vw, 207px)" src="../img/cycling-480.webp" alt="Яков на электровелосипеде на горной тропе среди ёлок" width="480" height="640" loading="lazy" decoding="async"><figcaption><span class="mono gal-n">02</span><span class="mono gal-t">Велосипед</span></figcaption></figure>
+        <figure class="gal-item"><img srcset="../img/hiking-c480.webp 480w, ../img/hiking-c768.webp 768w" sizes="(max-width: 980px) 47vw, min(27vw, 384px)" src="../img/hiking-c768.webp" alt="Заснеженные вершины над осенним склоном с канатной дорогой" width="768" height="698" loading="lazy" decoding="async"><figcaption><span class="mono gal-n">03</span><span class="mono gal-t">Походы</span></figcaption></figure>
+        <figure class="gal-item"><img srcset="../img/running-240.webp 240w, ../img/running-480.webp 480w" sizes="(max-width: 600px) 27vw, (max-width: 980px) 23vw, min(13.5vw, 188px)" src="../img/running-480.webp" alt="Яков бежит на соревновании, улыбается и показывает знак победы" width="480" height="712" loading="lazy" decoding="async"><figcaption><span class="mono gal-n">04</span><span class="mono gal-t">Бег</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="wrap">
+      <div class="contacts-head">
+        <h2 class="contacts-title" id="contacts-title" data-rv>Давайте работать <span class="muted">вместе.</span></h2>
+        <p class="contacts-note" data-rv style="--d:.1s">Открыт к новым ролям и проектам в финтехе, крипте и AI-продуктах. Быстрее всего связаться со мной в Telegram.</p>
+      </div>
+      <ul class="c-list">
+        <li data-rv style="--d:0s"><a class="c-row" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Telegram @yakovbronnikov"><span class="c-name">Telegram</span><span class="c-handle" data-scramble aria-hidden="true">@yakovbronnikov</span><span class="c-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></i></span></a></li>
+        <li data-rv style="--d:.06s"><a class="c-row" href="https://www.linkedin.com/in/yakovbronnikov/" target="_blank" rel="noopener" aria-label="LinkedIn in/yakovbronnikov"><span class="c-name">LinkedIn</span><span class="c-handle" data-scramble aria-hidden="true">in/yakovbronnikov</span><span class="c-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></i></span></a></li>
+        <li data-rv style="--d:.12s"><a class="c-row" href="https://www.instagram.com/yakovbronnikov/" target="_blank" rel="noopener" aria-label="Instagram @yakovbronnikov"><span class="c-name">Instagram</span><span class="c-handle" data-scramble aria-hidden="true">@yakovbronnikov</span><span class="c-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></i></span></a></li>
+        <li data-rv style="--d:.18s"><a class="c-row" href="https://dribbble.com/yakovbronnikov" target="_blank" rel="noopener" aria-label="Dribbble dribbble.com/yakovbronnikov"><span class="c-name">Dribbble</span><span class="c-handle" data-scramble aria-hidden="true">dribbble.com/yakovbronnikov</span><span class="c-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></i></span></a></li>
+        <li data-rv style="--d:.24s"><button class="c-row is-copy" type="button" id="copy-email" data-email="yakovbronn@gmail.com" data-label-write="Email yakovbronn@gmail.com, написать письмо" data-label-copy="Email yakovbronn@gmail.com, копировать в буфер обмена" data-copied="Скопировано в буфер обмена" data-copy-hint="Нажмите Ctrl+C или ⌘C, чтобы скопировать" aria-label="Email yakovbronn@gmail.com, копировать в буфер обмена"><span class="c-name">Email</span><span class="c-handle" data-scramble aria-hidden="true">yakovbronn@gmail.com</span><span class="c-a" aria-hidden="true"><i><svg viewbox="0 0 12 12"><rect x="3.5" y="3.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.1"></rect><path d="M1.5 8.5v-7h7" fill="none" stroke="currentColor" stroke-width="1.1"></path></svg><svg viewbox="0 0 12 12"><rect x="3.5" y="3.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.1"></rect><path d="M1.5 8.5v-7h7" fill="none" stroke="currentColor" stroke-width="1.1"></path></svg></i></span></button></li>
+      </ul>
+      <p class="sr-only" id="copy-status" aria-live="polite"></p>
+    </div>
+  </section>
+  <footer class="wrap foot mono"><span>© 2026 Yakov Bronnikov</span><span>AI Product Designer</span></footer>
+</main>
+
+<!-- ---------- case study: Unlimit Accounts. Opens over the page as an article (#case/unlimit-accounts) ---------- -->
+<article class="case" id="case-accounts" data-case="unlimit-accounts" aria-labelledby="cs-title" tabindex="-1" hidden>
+  <div class="cs-bar">
+    <div class="wrap cs-bar-in">
+      <button type="button" class="cs-back mono" data-case-close><svg viewbox="0 0 12 12" aria-hidden="true"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><span data-scramble>Назад к работам</span></button>
+      <span class="cs-name mono" aria-hidden="true">Unlimit Accounts</span>
+      <a class="btn btn-solid btn-sm cs-contact" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Связаться со мной в Telegram"><span class="btn-l" data-scramble aria-hidden="true">Связаться со мной</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+    </div>
+    <span class="cs-prog" aria-hidden="true"></span>
+  </div>
+
+  <header class="wrap cs-hero">
+    <p class="proj-meta mono" data-rv><span>Unlimit</span><span>2025–2026</span><span>Web, iOS, Android</span></p>
+    <h1 class="cs-title" id="cs-title" data-rv style="--d:.06s">Unlimit Accounts</h1>
+    <p class="cs-dek" data-rv style="--d:.12s">Редизайн B2B-банка на дизайн-системе: от аудита старого бэкенда до телефона, который подписывает каждый платёж.</p>
+    <dl class="cs-facts" data-rv style="--d:.18s">
+      <div><dt class="mono">Роль</dt><dd>Product Designer</dd></div>
+      <div><dt class="mono">Платформы</dt><dd>Веб и мобильное приложение</dd></div>
+      <div><dt class="mono">Год</dt><dd>2025–2026</dd></div>
+      <div><dt class="mono">Компания</dt><dd>Unlimit</dd></div>
+    </dl>
+  </header>
+
+  <figure class="wrap cs-cover" data-rv>
+    <img srcset="../img/accounts-800.webp 800w, ../img/accounts-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(94vw, 1348px)" src="../img/accounts-1440.webp" alt="Unlimit Accounts: веб-дашборд с валютами, картами и транзакциями, карточный платёж в процессе и экран карты на мобильном" width="1440" height="960" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="wrap cs-main">
+    <section class="cs-sec" aria-labelledby="cs-h1">
+      <p class="cs-n mono" data-rv>01 — До</p>
+      <div class="cs-body">
+        <h2 id="cs-h1" data-rv>Мощный банк в неудобной обёртке</h2>
+        <p data-rv>B2B-банк сложнее розничного. Платёж нельзя просто отправить: его создают, затем он собирает две подписи, <strong>подпись A и подпись B</strong>, и только потом уходит. За этим стоит <strong>модель ролей и прав доступа</strong>: кто создаёт, кто подписывает, кто может только смотреть. Добавьте <strong>мультивалютные счета и карты</strong> — и получите продукт, где каждая ошибка интерфейса стоит клиенту денег и времени.</p>
+        <p data-rv>Старый интерфейс технически справлялся со всем этим, но выглядел устаревшим и плохо объяснял, что происходит. Клиенты не могли понять, на каком этапе платёж и чья подпись нужна следующей, и их вопросы копились у менеджеров поддержки. Данные это подтверждали: старый интерфейс набрал 58 из 100 по SUS против средней по отрасли 68, а каждый седьмой клиент обращался в поддержку каждый месяц. Задача была не освежить визуал, а сделать сложную логику понятной, не потеряв по пути ни одного сценария, и доказать результат метриками.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-old-drafts-800.avif 800w, ../img/case-old-drafts-1200.avif 1200w, ../img/case-old-drafts-1600.avif 1600w, ../img/case-old-drafts-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-old-drafts-1600.webp" alt="Старый веб-банк Unlimit: список «Drafts» из четырёх платежей со счёта 000001 в United Kingdom Suppliers, у каждого две маленькие галочки подписи, а над списком кнопки Send, Sign, Unsign и Delete" width="1600" height="889" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Старый интерфейс: список черновиков платежей. Две маленькие галочки в строке были единственной подсказкой, чьей подписи не хватает</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h2">
+      <p class="cs-n mono" data-rv>02 — Исследование</p>
+      <div class="cs-body">
+        <h2 id="cs-h2" data-rv>Сначала понять, что уже работает</h2>
+        <p data-rv>Я начал с аудита, а не с экранов. Прошёлся по бэкенду старого банка, чтобы увидеть реальную функциональность: какие операции, статусы и роли действительно существуют, а не только те, что показывает интерфейс. Параллельно я поговорил с <strong>менеджерами поддержки</strong>, которые каждый день видят, где спотыкаются клиенты, и с самими <strong>клиентами</strong>.</p>
+        <p data-rv>Третьим источником была <strong>продуктовая аналитика</strong>. Я разобрал воронки ключевых сценариев, нашёл шаги, где люди застревают, и сопоставил их с темами обращений в поддержку. Вместе с опросами NPS, CSAT и SUS это дало базовые KPI — точку отсчёта, с которой мы потом сравнивали редизайн.</p>
+        <p data-rv>Результатом стал набор <strong>функциональных требований</strong>: полная карта того, что умеет банк, плюс изменения, которых ждали пользователи и поддержка. Этот документ стал общим языком для дизайна, разработки и бизнеса и страховкой от потери критичного сценария в редизайне. Я возвращался к нему на каждом следующем шаге.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h3">
+      <p class="cs-n mono" data-rv>03 — Решение</p>
+      <div class="cs-body">
+        <h2 id="cs-h3" data-rv>Дизайн-система как фундамент</h2>
+        <p data-rv>Чтобы редизайн не превратился в перекрашивание, я начал с <strong>дизайн-системы</strong>: токены, типографика, компоненты и паттерны для банковских сценариев — таблиц транзакций, статусов платежей, полей суммы и валюты. <strong>Светлая и тёмная темы</strong> заложены на уровне токенов, поэтому каждый новый экран работает в обеих с первого дня.</p>
+        <p data-rv>Самое необычное было в том, как появлялись макеты. Я собирал дизайн-систему вместе с <strong>AI-агентом</strong>, а затем агент собирал на ней каждый экран. Я сознательно не правил макеты руками. Когда экран получался неверным, я исправлял причину — требование или компонент, — а не симптом. Так каждое исправление улучшало всю систему, а не один экран.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-accounts-ds-800.avif 800w, ../img/case-accounts-ds-1200.avif 1200w, ../img/case-accounts-ds-1600.avif 1600w, ../img/case-accounts-ds-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-accounts-ds-1600.webp" alt="Компоненты дизайн-системы рядом в светлой и тёмной темах: кнопки Send, Details, Cancel, Top up, Delete и Exchange с вариантами disabled, loading и иконками; поля поиска, счёта и суммы, включая состояние ошибки; чекбоксы, радиокнопки, переключатели и свитч Day, Week, Month; чипы статусов и фильтры дат; тосты и тултип" width="1600" height="900" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Одни и те же компоненты в светлой и тёмной темах: кнопки, поля, контролы, статусы и обратная связь</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h4">
+      <p class="cs-n mono" data-rv>04 — Эффект</p>
+      <div class="cs-body">
+        <h2 id="cs-h4" data-rv>До → после</h2>
+        <p data-rv>Новый банк закрыл болевые точки, найденные в исследовании, прежде всего в самых сложных для B2B сценариях. Эффект мы измерили продуктовыми метриками, сравнив квартал до запуска с кварталом после.</p>
+      </div>
+      <div class="cs-kpi" role="table" aria-label="KPI до и после редизайна" data-rv>
+        <div class="cs-kpi-row cs-kpi-head mono" role="row"><span role="columnheader">KPI</span><span role="columnheader">До</span><span role="columnheader">После</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>NPS</b><i class="mono">Net Promoter Score</i></span><span role="cell" class="k-was">+12</span><span role="cell" class="k-now">+38</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>CSAT</b><i class="mono">Customer Satisfaction Score</i></span><span role="cell" class="k-was">3.6 / 5</span><span role="cell" class="k-now">4.4 / 5</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>SUS</b><i class="mono">System Usability Scale</i></span><span role="cell" class="k-was">58 / 100</span><span role="cell" class="k-now">82 / 100</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>TSR</b><i class="mono">Task Success Rate</i></span><span role="cell" class="k-was">74%</span><span role="cell" class="k-now">92%</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Доля обращений</b><i class="mono">клиенты, обратившиеся в поддержку за месяц</i></span><span role="cell" class="k-was">14%</span><span role="cell" class="k-now">8%</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>TTM</b><i class="mono">Time to Market</i></span><span role="cell" class="k-was">~6 недель</span><span role="cell" class="k-now">~2 недели</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Внедрение функций</b><i class="mono">клиенты, использующие новые функции</i></span><span role="cell" class="k-was">23%</span><span role="cell" class="k-now">51%</span></div>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-accounts-ba-800.avif 800w, ../img/case-accounts-ba-1200.avif 1200w, ../img/case-accounts-ba-1600.avif 1600w, ../img/case-accounts-ba-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-accounts-ba-1600.webp" alt="До и после на мобильном. До: экран карты с последними транзакциями и шит с деталями черновика и двумя маленькими галочками подписи. После: шит карты с балансом, Apple Wallet и действиями с картой, и шит платежа с таймлайном согласований, разбивкой суммы и кнопкой Approve and send" width="1600" height="814" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Старые и новые экраны</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h5">
+      <p class="cs-n mono" data-rv>05 — Мобильное приложение</p>
+      <div class="cs-body">
+        <h2 id="cs-h5" data-rv>Второй ключ к каждому платежу</h2>
+        <p data-rv>Мобильное приложение строилось параллельно на той же дизайн-системе, и у него особая роль. Оно работает как <strong>второй фактор аутентификации</strong>: чтобы подписать платёж, пользователь подтверждает его через push-уведомление. Здесь важен баланс. Подтверждение должно занимать секунды, но до нажатия человек видит, чей это логин, что произойдёт и точную сумму, а таймер уже идёт, — чтобы он никогда не подписал больше, чем собирался. Подписание перестало быть узким местом, и это одна из причин роста CSAT.</p>
+        <p data-rv>То же приложение даёт одноразовый код для входа в веб-версию и держит настройки безопасности в одном месте: код-пароль, QR-сканер, PIN и биометрию. Кроме того, в нём то, что удобнее держать в кармане: счета и карты, история транзакций, уведомления. Благодаря общей компонентной системе веб и мобильное приложение выглядят и ведут себя как один продукт.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-accounts-mobile-800.avif 800w, ../img/case-accounts-mobile-1200.avif 1200w, ../img/case-accounts-mobile-1600.avif 1600w, ../img/case-accounts-mobile-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-accounts-mobile-1600.webp" alt="Три мобильных экрана. Настройки с профилем, компанией и группой безопасности: код-пароль, QR-сканер, смена PIN и биометрия. Шит код-пароля с шестизначным одноразовым кодом для текущего логина. Запрос на подтверждение транзакции с обратным отсчётом, логином, действием и суммой, и кнопками Reject и Approve" width="1600" height="1035" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Телефон как второй ключ: настройки безопасности, одноразовый код и подтверждение платежа</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h6">
+      <p class="cs-n mono" data-rv>06 — Итог</p>
+      <div class="cs-body">
+        <h2 id="cs-h6" data-rv>Больше, чем редизайн</h2>
+        <p data-rv>Банк получил современный интерфейс, в котором сложные B2B-сценарии понятны без звонка в поддержку, а команда — единый источник правды для дизайна и разработки. NPS вырос с +12 до +38, а благодаря дизайн-системе новые функции доходят до клиентов в три раза быстрее.</p>
+        <p data-rv>Главное, дизайн-система переросла один продукт. На ней построены <strong>система онбординга новых клиентов</strong> и <strong>крипто-продукты бренда</strong>, так что проект задал направление для всей экосистемы.</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span>Веб-банк и мобильное приложение на одной дизайн-системе</li>
+          <li><span class="mono">02</span>Светлая и тёмная темы из коробки</li>
+          <li><span class="mono">03</span>Фундамент для онбординга и крипто-продуктов</li>
+          <li><span class="mono">04</span>Макеты собирает агент из системы и требований, без рисования руками</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cs-h7">
+      <p class="cs-n mono" data-rv>07 — Выводы</p>
+      <div class="cs-body">
+        <h2 id="cs-h7" class="sr-only">Что я вынес</h2>
+        <p class="cs-take" data-rv>Проект изменил моё представление о роли дизайнера. Когда макеты собирает агент, ценность смещается к пониманию продукта, точным требованиям и хорошо построенной системе: агент масштабирует только то, что уже хорошо описано.</p>
+        <p data-rv>В B2B, где каждый экран связан с деньгами и правами доступа, именно эта точность отличает удобный продукт от рискованного. А KPI, зафиксированные до старта, превратили разговор о дизайне из «нравится или нет» в разговор о результатах.</p>
+      </div>
+    </section>
+
+    <footer class="cs-end">
+      <button type="button" class="btn btn-back" data-case-close aria-label="Назад к работам"><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span><span class="btn-l" data-scramble aria-hidden="true">Назад к работам</span></button>
+      <button type="button" class="btn btn-solid btn-fwd" data-case-next="kaspi-cinema" aria-label="Следующий кейс: Cinema Tickets"><span class="btn-l" data-scramble aria-hidden="true">Следующий кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button>
+    </footer>
+  </div>
+</article>
+
+<!-- ---------- case study: Cinema Tickets, Kaspi.kz (#case/kaspi-cinema) ---------- -->
+<article class="case" id="case-kaspi" data-case="kaspi-cinema" aria-labelledby="ck-title" tabindex="-1" hidden>
+  <div class="cs-bar">
+    <div class="wrap cs-bar-in">
+      <button type="button" class="cs-back mono" data-case-close><svg viewbox="0 0 12 12" aria-hidden="true"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><span data-scramble>Назад к работам</span></button>
+      <span class="cs-name mono" aria-hidden="true">Cinema Tickets</span>
+      <a class="btn btn-solid btn-sm cs-contact" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Связаться со мной в Telegram"><span class="btn-l" data-scramble aria-hidden="true">Связаться со мной</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+    </div>
+    <span class="cs-prog" aria-hidden="true"></span>
+  </div>
+
+  <header class="wrap cs-hero">
+    <p class="proj-meta mono" data-rv><span>Kaspi.kz</span><span>2026</span><span>Мобильное приложение</span></p>
+    <h1 class="cs-title" id="ck-title" data-rv style="--d:.06s">Cinema Tickets</h1>
+    <p class="cs-dek" data-rv style="--d:.12s">Новый сервис в суперприложении, где уже есть всё: как люди покупают билеты сегодня и путь от результатов поиска до QR-кода у входа.</p>
+    <dl class="cs-facts" data-rv style="--d:.18s">
+      <div><dt class="mono">Роль</dt><dd>Product Designer / UX Researcher</dd></div>
+      <div><dt class="mono">Продукт</dt><dd>Билеты в кино и на мероприятия внутри суперприложения Kaspi.kz</dd></div>
+      <div><dt class="mono">Платформа</dt><dd>Мобильное приложение Kaspi.kz</dd></div>
+      <div><dt class="mono">Год</dt><dd>2026, от анализа конкурентов до финального пользовательского сценария</dd></div>
+    </dl>
+  </header>
+
+  <figure class="wrap cs-cover" data-rv>
+    <img srcset="../img/kaspi-800.webp 800w, ../img/kaspi-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(94vw, 1348px)" src="../img/kaspi-1440.webp" alt="Cinema Tickets в Kaspi.kz: список сервисов, афиша фильмов, оплата, напоминание в чате, билет с QR-кодом, мои билеты, страница фильма и подтверждение покупки" width="1440" height="960" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="wrap cs-main">
+    <section class="cs-sec" aria-labelledby="ck-h1">
+      <p class="cs-n mono" data-rv>01 — Контекст</p>
+      <div class="cs-body">
+        <h2 id="ck-h1" data-rv>В Kaspi.kz есть всё, кроме кино</h2>
+        <p data-rv>В Казахстане Kaspi.kz — больше, чем банк. Почти у всех в стране здесь есть счёт, а в приложении давно живут маркетплейс Kaspi Magazin, билеты на поезда и самолёты, бронирование отелей, оплата коммуналки и десятки других сервисов. В этом приложении можно прожить целый день, но за билетом в кино люди всё равно шли куда-то ещё.</p>
+        <p data-rv>Kaspi.kz решил закрыть этот пробел и добавить билеты в кино и на мероприятия. Моя задача как product designer и исследователя была понять, как люди покупают билеты сегодня, и спроектировать путь от поиска фильма до билета на экране телефона.</p>
+        <p data-rv>Сложность была не в экранах, а в привычках. У людей уже есть <strong>Kino.kz</strong> и <strong>Ticketon</strong> — знакомые сервисы, которым они доверяют. Новому сервису недостаточно быть «ещё одним местом, где продают билеты»: он должен быть удобнее и попадаться на глаза в момент, когда человек планирует пойти в кино.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-kino-entry-800.avif 800w, ../img/case-kino-entry-1200.avif 1200w, ../img/case-kino-entry-1600.avif 1600w, ../img/case-kino-entry-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-kino-entry-1600.webp" alt="Три экрана. Результаты Google по запросу о билетах в кино: сначала Kaspi.kz, затем Ticketon и Яндекс Афиша. Главный экран Kaspi.kz с новой иконкой «Кино» среди магазина, банка, платежей и переводов. Список сервисов Kaspi.kz с новым пунктом «Билеты в кино»" width="1600" height="867" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Способы попасть в новый сервис: Kaspi.kz в результатах поиска, иконка кино на главном экране и в списке сервисов</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h2">
+      <p class="cs-n mono" data-rv>02 — Конкуренты</p>
+      <div class="cs-body">
+        <h2 id="ck-h2" data-rv>Что взять, а что не повторять</h2>
+        <p data-rv>Я начал с двух ближайших конкурентов — <strong>Kino.kz</strong> и <strong>Ticketon</strong> — и прошёл каждый по экранам, весь путь от поиска фильма или мероприятия до билета на телефоне. У каждого было что-то, что стоит взять, и что-то, что не стоит повторять.</p>
+      </div>
+      <div class="cs-tbl" style="--cols:minmax(0,.6fr) minmax(0,1.5fr) minmax(0,1fr)" role="table" aria-label="Kino.kz и Ticketon, шаг за шагом" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader">Шаг</span><span role="columnheader">Что я увидел</span><span role="columnheader">Вывод для Kaspi.kz</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Страница фильма</span><span role="cell" data-l="Что я увидел">Kino.kz: даты и первые сеансы на первом экране. Ticketon: баннер занимает весь первый экран, затем идёт описание, а билеты далеко внизу</span><span role="cell" data-l="Вывод для Kaspi.kz">Даты и ближайшие сеансы на первом экране, без скролла</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Оплата</span><span role="cell" data-l="Что я увидел">Ticketon отправляет платить на сторонний сервис и не возвращает к билету</span><span role="cell" data-l="Вывод для Kaspi.kz">Оплата внутри Kaspi.kz, без ухода на другие сайты</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">После оплаты</span><span role="cell" data-l="Что я увидел">Kino.kz открывает список билетов, и сам билет ещё нужно открыть. Ticketon присылает билет по SMS</span><span role="cell" data-l="Вывод для Kaspi.kz">Сам билет открывается сразу после оплаты</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Билет</span><span role="cell" data-l="Что я увидел">Kino.kz ставит обложку и детали сверху, а QR-код — в самом низу страницы</span><span role="cell" data-l="Вывод для Kaspi.kz">Сначала QR-код, детали сеанса ниже</span></div>
+      </div>
+      <div class="cs-body cs-after">
+        <p data-rv>К этому добавлялось общее впечатление: веб-интерфейс Ticketon выглядит устаревшим и заметно тормозит. Каждая из этих мелочей по отдельности — ерунда, но вместе они складываются в то, как ощущается сервис.</p>
+        <p data-rv>Разбор свёлся к двум моментам, которые решают всё: как быстро человек видит сеансы и как быстро находит QR-код у входа в зал.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-kino-rivals-800.avif 800w, ../img/case-kino-rivals-1200.avif 1200w, ../img/case-kino-rivals-1600.avif 1600w, ../img/case-kino-rivals-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-kino-rivals-1600.webp" alt="Две страницы фильма рядом. Kino.kz: город и язык сверху, трейлер, название и жанровые теги, баннер кэшбэка, вкладки «Билеты», «О фильме» и «Отзывы», даты апреля, фильтры по времени и по кинотеатру, первый сеанс в Kinoforum 15. Ticketon: баннер экосистемы Freedom с иконками сервисов, шапка Ticketon и категории, хлебные крошки и постер фильма, занимающий весь первый экран" width="1600" height="1010" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Страница фильма в Kino.kz и Ticketon: Kino.kz показывает даты и первый сеанс на первом экране, Ticketon заполняет его постером</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h3">
+      <p class="cs-n mono" data-rv>03 — Интервью</p>
+      <div class="cs-body">
+        <h2 id="ck-h3" data-rv>Как люди на самом деле покупают билеты</h2>
+        <p data-rv>Разбор конкурентов показал интерфейсы, а не людей. Чтобы услышать пользователей, я провёл <strong>6 глубинных интервью</strong>. Респонденты — от 24 до 39 лет, ходят в кино 1–5 раз в год, покупают билеты онлайн, пользуются суперприложениями и уже пробовали несколько сервисов продажи билетов.</p>
+        <p data-rv>Я искал ответы на три вопроса: как люди покупают билеты сейчас, какие сценарии для них важнее всего и где они спотыкаются. Из разговоров вышло пять инсайтов.</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Путь к билету начинается в поисковике.</strong> Четверо из шести ищут билеты в Google или Яндексе и переходят по знакомым ссылкам: Kino.kz, Ticketon, сайты кинотеатров. Привычка уже сформирована, и главный вход для нового сервиса — результаты поиска.</div></li>
+          <li><span class="mono">02</span><div><strong>В суперприложении покупают за кэшбэк и скорость.</strong> Двое из шести уже покупают билеты внутри суперприложения — ради кэшбэка и быстрой оплаты. Значит, люди готовы покупать билеты в приложении своего банка, если сервис попадётся на глаза.</div></li>
+          <li><span class="mono">03</span><div><strong>Люди забывают дату и время.</strong> Чтобы проверить, они снова открывают билет, а один респондент несколько раз пропускал сеанс. Напрашивается напоминание за несколько часов до начала.</div></li>
+          <li><span class="mono">04</span><div><strong>Иногда выбирают кинотеатр, а не фильм.</strong> Для некоторых важно видеть сеансы в конкретном кинотеатре — том, куда удобно добраться. Не каждый сервис это умеет, а фильтр по кинотеатру нужен и в поиске, и на странице фильма.</div></li>
+          <li><span class="mono">05</span><div><strong>Название кинотеатра — не адрес.</strong> Названия бывают обманчиво похожи, как Chaplin MEGA Alma-Ata, и люди не сразу понимают, куда идти. Адрес должен стоять рядом с названием.</div></li>
+        </ol>
+        <p data-rv>Первые два инсайта — о том, как привести людей в сервис. Остальные три — о том, как сделать его удобным внутри и довести людей до зала.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h4">
+      <p class="cs-n mono" data-rv>04 — Гипотезы</p>
+      <div class="cs-body">
+        <h2 id="ck-h4" data-rv>От инсайтов к цифрам</h2>
+        <p data-rv>Инсайты нужно было превратить в ставки, которые можно проверить. Каждый я формулировал как «если мы сделаем X, метрика Y вырастет на Z за период» и подкреплял вторым источником, где он был.</p>
+        <p data-rv>Аналитики у меня не было: продукта внутри Kaspi.kz ещё не существовало. Поэтому для первой проверки я использовал данные поисковых запросов из Яндекс Wordstat, а целевые значения задал экспертной оценкой. Это ориентиры, которые стоит уточнить после запуска.</p>
+      </div>
+      <div class="cs-tbl is-wide" style="--cols:minmax(0,1.3fr) minmax(0,.7fr) minmax(0,1.2fr)" role="table" aria-label="Гипотезы, их цели и обоснования" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader">Гипотеза</span><span role="columnheader">Цель</span><span role="columnheader">Обоснование</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Привлечь</b><i>если сервис появляется в результатах поиска, придут люди, которые уже ищут билеты</i></span><span role="cell" data-l="Цель"><b>MAU</b><i class="mono">+30% за 3 месяца</i></span><span role="cell" data-l="Обоснование">Инсайт про поисковик. Wordstat: 118 084 запроса «билеты в кино» в месяц, из них 2 384 из Казахстана</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Продать</b><i>если добавим фильтр по кинотеатру, станет проще найти нужный сеанс</i></span><span role="cell" data-l="Цель"><b>Conversion rate</b><i class="mono">+5% за месяц</i></span><span role="cell" data-l="Обоснование">Инсайт про выбор кинотеатра. Wordstat: из 775 запросов «билеты в кино» в Алматы 253 (около 33%) упоминают кинотеатр</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Вернуть</b><i>если напомним о сеансе за несколько часов, люди перестанут пропускать сеансы и будут возвращаться чаще</i></span><span role="cell" data-l="Цель"><b>Retention rate</b><i class="mono">+24% за полгода</i></span><span role="cell" data-l="Обоснование">Инсайт про забытые сеансы</span></div>
+      </div>
+      <div class="cs-body cs-after">
+        <p data-rv>Три гипотезы покрывают всю воронку: привлечь, помочь купить и вернуть. И каждая метрика проверяет конкретное дизайн-решение, а не «лучший опыт» вообще.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h5">
+      <p class="cs-n mono" data-rv>05 — Пользовательский сценарий</p>
+      <div class="cs-body">
+        <h2 id="ck-h5" data-rv>От поиска до QR-кода</h2>
+        <p data-rv>Дальше я собрал полный пользовательский сценарий со всеми ветками, сразу в финальных макетах. На каждом экране отметил, на какой инсайт или находку конкурентов он опирается, чтобы любое решение можно было проследить до причины.</p>
+      </div>
+      <figure class="cs-fig cs-diagram" data-rv>
+        <div class="cs-diagram-in">
+          <svg viewbox="0 0 688 548" role="img" aria-label="Пользовательский сценарий. Два входа: результаты поиска со ссылкой, открывающей приложение, и главный экран Kaspi.kz с иконкой на время запуска — по инсайтам 01, 02 и гипотезе MAU. Оба ведут к поиску фильма с фильтром по кинотеатру и адресом рядом с названием — по инсайтам 04, 05 и гипотезе конверсии. Затем страница фильма с датами и сеансами на первом экране — сильная сторона Kino.kz. Затем оплата внутри Kaspi.kz без ухода на другие сайты — слабость Ticketon. Затем билет, который открывается сразу, с QR-кодом наверху, — слабости Kino.kz и Ticketon. Наконец, напоминание за два часа до сеанса — по инсайту 03 и гипотезе удержания.">
+            <defs><marker id="ck-arrow" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="6" markerheight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-head"></path></marker></defs>
+            <g class="d-edge">
+              <path d="M124 80V112" marker-end="url(#ck-arrow)"></path><path d="M344 80V112" marker-end="url(#ck-arrow)"></path>
+              <path d="M234 168V200" marker-end="url(#ck-arrow)"></path><path d="M234 256V288" marker-end="url(#ck-arrow)"></path>
+              <path d="M234 344V376" marker-end="url(#ck-arrow)"></path><path d="M234 432V464" marker-end="url(#ck-arrow)"></path>
+            </g>
+            <rect x="24" y="24" width="200" height="56" class="d-box"></rect><text x="124" y="48" text-anchor="middle" class="d-t">Результаты поиска</text><text x="124" y="66" text-anchor="middle" class="d-sub">ссылка открывает приложение</text>
+            <rect x="244" y="24" width="200" height="56" class="d-box"></rect><text x="344" y="48" text-anchor="middle" class="d-t">Главный экран Kaspi.kz</text><text x="344" y="66" text-anchor="middle" class="d-sub">иконка на время запуска</text>
+            <text x="476" y="56" class="d-note">инсайты 01, 02 · MAU</text>
+            <rect x="84" y="112" width="300" height="56" class="d-box"></rect><text x="234" y="136" text-anchor="middle" class="d-t">Поиск фильма</text><text x="234" y="154" text-anchor="middle" class="d-sub">фильтр по кинотеатру, адрес рядом с названием</text>
+            <text x="416" y="144" class="d-note">инсайты 04, 05 · конверсия</text>
+            <rect x="84" y="200" width="300" height="56" class="d-box"></rect><text x="234" y="224" text-anchor="middle" class="d-t">Страница фильма</text><text x="234" y="242" text-anchor="middle" class="d-sub">даты и сеансы на первом экране</text>
+            <text x="416" y="232" class="d-note">сильная сторона Kino.kz</text>
+            <rect x="84" y="288" width="300" height="56" class="d-box"></rect><text x="234" y="312" text-anchor="middle" class="d-t">Оплата внутри Kaspi.kz</text><text x="234" y="330" text-anchor="middle" class="d-sub">без ухода на другие сайты</text>
+            <text x="416" y="320" class="d-note">слабость Ticketon</text>
+            <rect x="84" y="376" width="300" height="56" class="d-box is-key"></rect><text x="234" y="400" text-anchor="middle" class="d-t is-key">Билет</text><text x="234" y="418" text-anchor="middle" class="d-sub is-key">открывается сразу, QR-код наверху</text>
+            <text x="416" y="408" class="d-note">слабости Kino.kz и Ticketon</text>
+            <rect x="84" y="464" width="300" height="56" class="d-box"></rect><text x="234" y="488" text-anchor="middle" class="d-t">Напоминание о сеансе</text><text x="234" y="506" text-anchor="middle" class="d-sub">уведомление за два часа до начала</text>
+            <text x="416" y="496" class="d-note">инсайт 03 · удержание</text>
+          </svg>
+        </div>
+        <figcaption class="mono">Два входа встречаются в одном пути, а рядом с каждым шагом — откуда пришло решение<span class="cs-swipe"> · смахните, чтобы увидеть всё</span></figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <p data-rv>Ключевые решения:</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Вход из поиска.</strong> Ссылка в результатах Google и Яндекса ведёт прямо в сервис внутри приложения. Люди ищут билеты так, как привыкли, но покупают их в Kaspi.kz.</div></li>
+          <li><span class="mono">02</span><div><strong>Иконка на главном экране — на время запуска.</strong> У Kaspi.kz десятки сервисов, и не все попадают на главный экран. Новый сервис там легко пропустить, поэтому я предложил на время поставить его иконку на главный экран.</div></li>
+          <li><span class="mono">03</span><div><strong>Кинотеатр как способ войти.</strong> Фильтр по кинотеатру есть и в поиске, и на странице фильма, а название кинотеатра всегда идёт с адресом.</div></li>
+          <li><span class="mono">04</span><div><strong>Сеансы на первом экране.</strong> Страница фильма не прячет билеты под баннер: даты и ближайшие сеансы видны сразу, как в Kino.kz.</div></li>
+          <li><span class="mono">05</span><div><strong>Из оплаты сразу к билету.</strong> Оплата происходит внутри Kaspi.kz, а после неё открывается сам билет: не список билетов и не SMS.</div></li>
+          <li><span class="mono">06</span><div><strong>Сначала QR-код.</strong> У входа людям нужен именно QR-код, поэтому он стоит наверху, а детали сеанса — ниже.</div></li>
+          <li><span class="mono">07</span><div><strong>Напоминание за два часа до сеанса.</strong> Уведомление спасает от пропущенного сеанса и заодно проверяет гипотезу удержания.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-kino-flow-800.avif 800w, ../img/case-kino-flow-1200.avif 1200w, ../img/case-kino-flow-1600.avif 1600w, ../img/case-kino-flow-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-kino-flow-1600.webp" alt="Три экрана нового сервиса. Страница фильма: кадр, рейтинг и возрастное ограничение, жанры, даты апреля, по времени или по кинотеатру, и сеансы с кинотеатром, его адресом, ценой и языком. Оплата: 2 билета за 3 400 тенге, опция потратить бонусы, оплата Kaspi Gold, в рассрочку или картой другого банка, и кнопка Pay. Билет: QR-код наверху, затем фильм, адрес кинотеатра, места, сумма, номер заказа и способ оплаты" width="1600" height="874" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Страница фильма с сеансами на первом экране, оплата внутри Kaspi.kz и билет с QR-кодом наверху</figcaption>
+      </figure>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-kino-reminder-800.avif 800w, ../img/case-kino-reminder-1200.avif 1200w, ../img/case-kino-reminder-1600.avif 1600w, ../img/case-kino-reminder-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-kino-reminder-1600.webp" alt="Сообщение в 08:00 в чате «Кино в Kaspi.kz»: кадр из фильма, текст о том, что сеанс начинается сегодня в 10:00, адрес кинотеатра и кнопка «Открыть билет»" width="1600" height="1206" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Напоминание за два часа до сеанса, с адресом кинотеатра и кнопкой, открывающей билет</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h6">
+      <p class="cs-n mono" data-rv>06 — Итог</p>
+      <div class="cs-body">
+        <h2 id="ck-h6" data-rv>Сценарий, где у каждого экрана есть причина</h2>
+        <p data-rv>Сервис прошёл путь от идеи до финального пользовательского сценария. Результат — не просто набор экранов, а решения, каждое из которых подкреплено данными.</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div>Поэкранный разбор Kino.kz и Ticketon: что взять, а что не повторять</div></li>
+          <li><span class="mono">02</span><div>6 глубинных интервью и 5 инсайтов о том, как люди покупают билеты</div></li>
+          <li><span class="mono">03</span><div>3 гипотезы с целевыми метриками по всей воронке: MAU, conversion rate и retention rate</div></li>
+          <li><span class="mono">04</span><div>Финальный пользовательский сценарий со всеми ветками, каждый экран помечен инсайтом, на который он отвечает</div></li>
+          <li><span class="mono">05</span><div>План запуска: вход из результатов поиска и временная иконка на главном экране Kaspi.kz</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ck-h7">
+      <p class="cs-n mono" data-rv>07 — Выводы</p>
+      <div class="cs-body">
+        <h2 id="ck-h7" class="sr-only">Что я вынес</h2>
+        <p class="cs-take" data-rv>Покупка билета не заканчивается оплатой. Самые неудобные моменты наступают позже: за пару часов до сеанса, когда о нём забыли, и у входа, когда QR-код в самом низу страницы.</p>
+        <p data-rv>Именно здесь новый сервис может оказаться удобнее привычных.</p>
+        <p data-rv>Во-вторых, в суперприложении сервис конкурирует не только с внешними игроками, но и с десятками соседей за место на главном экране. Поэтому ответ на вопрос «как люди найдут сервис» — такая же часть дизайна, как и сами экраны.</p>
+        <p data-rv>В-третьих, отсутствие аналитики — не повод работать без цифр. Интервью и поисковые запросы дали достаточно оснований, чтобы сформулировать гипотезы с измеримыми целями и говорить с бизнесом на языке метрик, а не вкуса.</p>
+      </div>
+    </section>
+
+    <footer class="cs-end">
+      <button type="button" class="btn btn-back" data-case-close aria-label="Назад к работам"><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span><span class="btn-l" data-scramble aria-hidden="true">Назад к работам</span></button>
+      <button type="button" class="btn btn-solid btn-fwd" data-case-next="stable-lending" aria-label="Следующий кейс: Lending Protocol"><span class="btn-l" data-scramble aria-hidden="true">Следующий кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button>
+    </footer>
+  </div>
+</article>
+
+<!-- ---------- case study: Payment Pages (#case/payment-pages) ---------- -->
+<article class="case" id="case-payments" data-case="payment-pages" aria-labelledby="cp-title" tabindex="-1" hidden>
+  <div class="cs-bar">
+    <div class="wrap cs-bar-in">
+      <button type="button" class="cs-back mono" data-case-close><svg viewbox="0 0 12 12" aria-hidden="true"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><span data-scramble>Назад к работам</span></button>
+      <span class="cs-name mono" aria-hidden="true">Payment Pages</span>
+      <a class="btn btn-solid btn-sm cs-contact" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Связаться со мной в Telegram"><span class="btn-l" data-scramble aria-hidden="true">Связаться со мной</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+    </div>
+    <span class="cs-prog" aria-hidden="true"></span>
+  </div>
+
+  <header class="wrap cs-hero">
+    <p class="proj-meta mono" data-rv><span>Unlimit</span><span>2022–2025</span><span>Web</span></p>
+    <h1 class="cs-title" id="cp-title" data-rv style="--d:.06s">Payment Pages</h1>
+    <p class="cs-dek" data-rv style="--d:.12s">Хостируемый чекаут для тысячи платёжных методов: дизайн-система, JSON-конфигуратор и кастомайзер, которым мерчанты управляют сами.</p>
+    <dl class="cs-facts" data-rv style="--d:.18s">
+      <div><dt class="mono">Роль</dt><dd>Product Designer</dd></div>
+      <div><dt class="mono">Платформы</dt><dd>Платёжные страницы для веба и мобильного веба, кастомайзер в панели мерчанта</dd></div>
+      <div><dt class="mono">Годы</dt><dd>2022–2025</dd></div>
+      <div><dt class="mono">Компания</dt><dd>Unlimit</dd></div>
+    </dl>
+  </header>
+
+  <figure class="wrap cs-cover" data-rv>
+    <img srcset="../img/payments-800.webp 800w, ../img/payments-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(94vw, 1348px)" src="../img/payments-1440.webp" alt="Payment Pages: экраны чекаута для карт, MB WAY, Nequi, PayAttitude и PIX, с деталями заказа и страницей успеха" width="1440" height="960" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="wrap cs-main">
+    <section class="cs-sec" aria-labelledby="cp-h1">
+      <p class="cs-n mono" data-rv>01 — До</p>
+      <div class="cs-body">
+        <h2 id="cp-h1" data-rv>Страницы, которые никто не проектировал</h2>
+        <p data-rv>Payment Pages задумывался как продукт без фронтенда: предполагалось, что мерчанты подключат SDK и соберут интерфейс сами. Поэтому, когда я пришёл, бэкенд генерировал страницы как голый HTML, без фреймворка и дизайн-системы. Каждый из <strong>~80 платёжных методов</strong> приходилось рисовать, верстать и встраивать в бэкенд отдельно.</p>
+        <p data-rv>С кастомизацией было ещё сложнее. Чтобы страница выглядела как сайт мерчанта, запрос проходил цепочку <strong>мерчант → поддержка → CSS-файл → мерчант → поддержка → дизайнер → разработка</strong>. Дизайнер вручную проверял, что стили не ломают страницу, а разработка делала отдельную сборку под каждого клиента.</p>
+        <p data-rv>Тем временем компания выходила в <strong>Латинскую Америку и Африку</strong>, и на подходе была волна мерчантов и новых методов. Внешний вид платёжной страницы — не косметика. Она открывается в новой вкладке, и если не похожа на магазин, покупатель начинает сомневаться. По данным <a href="https://baymard.com/research-articles/perceived-security-of-payment-form" target="_blank" rel="noopener">Baymard Institute</a>, 19% пользователей бросают чекаут, потому что не доверяют сайту данные своей карты. Старый процесс такой масштаб не выдержал бы.</p>
+      </div>
+      <figure class="cs-fig cs-flow" data-rv>
+        <ol class="cs-chain mono" aria-label="Цепочка до: Мерчант, Поддержка, CSS-файл, Мерчант, Поддержка, Дизайнер, Разработка">
+          <li><span>Мерчант</span></li><li><span>Поддержка</span></li><li><span>CSS-файл</span></li><li><span>Мерчант</span></li><li><span>Поддержка</span></li><li><span>Дизайнер</span></li><li><span>Разработка</span></li>
+        </ol>
+        <figcaption class="mono">Один запрос на кастомизацию до: семь передач из рук в руки</figcaption>
+      </figure>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-pay-old-800.avif 800w, ../img/case-pay-old-1200.avif 1200w, ../img/case-pay-old-1600.avif 1600w, ../img/case-pay-old-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-pay-old-1600.webp" alt="Две старые платёжные страницы. Форма карты демо-магазина: номер карты, имя держателя, срок действия и CVV, кнопки Cancel и Pay и ряд логотипов платёжных систем. Страница SPEI: «Payment at SPEI» с номером заказа, суммой, получателем, CLABE, кодом платежа и сроком действия, короткой инструкцией, как платить, и кнопками Back и Save. Чувствительные данные размыты" width="1600" height="617" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Старые страницы: форма карты и реквизиты перевода SPEI, каждый метод собран вручную</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h2">
+      <p class="cs-n mono" data-rv>02 — Инициатива</p>
+      <div class="cs-body">
+        <h2 id="cp-h2" data-rv>Заметить узкое место до того, как оно станет кризисом</h2>
+        <p data-rv>Эту задачу мне никто не ставил — я пришёл к ней сам. Я измерил, сколько занимает запуск одного метода и одна кастомизация, прошёлся по обращениям в поддержку и наложил всё это на план выхода на новые рынки. Картина была ясна: при ожидаемом росте команда утонет в запусках, а очередь на кастомизацию будет расти быстрее, чем её кто-либо успеет разгребать.</p>
+        <p data-rv>Я принёс бизнесу две инициативы:</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Дизайн-система для платёжных страниц</strong>, чтобы сократить time to market новых методов.</div></li>
+          <li><span class="mono">02</span><div><strong>Кастомизация самообслуживанием в панели мерчанта</strong>, с ограниченным набором цветов и шрифтов: мерчант не может сломать страницу, но может сделать её своей.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h3">
+      <p class="cs-n mono" data-rv>03 — Дизайн-система</p>
+      <div class="cs-body">
+        <h2 id="cp-h3" data-rv>Одна система для тысячи разных методов</h2>
+        <p data-rv>Сложнее всего было разнообразие методов. Форма карты, <a href="https://www.payretailers.com/en/blog/latam-payment-methods-pix-vs-oxxo" target="_blank" rel="noopener">QR-код PIX</a> в Бразилии, ваучер OXXO со штрихкодом, который оплачивают наличными в магазине, код PagoEfectivo, длинная пошаговая инструкция — всё это должно было жить в одной системе. Покупатели на этих рынках привыкли к своим методам, поэтому я изучал локальные паттерны и закладывал их в компоненты, а не изобретал новые.</p>
+        <p data-rv>Так появилась <strong>дизайн-система универсальных блоков</strong>: сумма и детали заказа, QR-код, штрихкод, пошаговая инструкция, срок оплаты, статусы. Вместе с разработкой мы сделали <strong>JSON-конфигуратор</strong>: страница метода собирается из JSON-описания, и любое изменение сразу видно на странице. Запуск нового метода превратился из вёрстки HTML в описание конфигурации.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-pay-json-800.avif 800w, ../img/case-pay-json-1200.avif 1200w, ../img/case-pay-json-1600.avif 1600w, ../img/case-pay-json-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-pay-json-1600.webp" alt="До и после. Слева плотный блок запутанного, нечитаемого кода. Стрелка указывает вправо, на короткое JSON-описание страницы: два поля, email и полное имя, у каждого тип, подпись и placeholder, и две кнопки, Pay и «Назад в магазин», у каждой действие" width="1600" height="682" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">От написанного вручную кода для каждого метода к нескольким строкам JSON: поля, подписи и кнопки</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h4">
+      <p class="cs-n mono" data-rv>04 — Кастомизация</p>
+      <div class="cs-body">
+        <h2 id="cp-h4" data-rv>Кастомизация, которую мерчанты делают сами</h2>
+        <p data-rv>Вторая часть — кастомайзер в панели мерчанта. В его основе придуманный мной <strong>цветовой алгоритм</strong>: мерчант задаёт один-два цвета — брендовый и фон, — а алгоритм подбирает остальные оттенки для кнопок, полей, текста и состояний. Какие бы цвета ни выбрали, страница выглядит цельной и остаётся читаемой.</p>
+        <p data-rv>Остальное я сознательно ограничил: <strong>кураторский список шрифтов</strong> и <strong>три стиля скругления</strong> — от прямых углов через средние до полностью круглых кнопок-пилюль. Эти ограничения — гарантия. Мерчант не может сломать страницу, поэтому дизайнеру больше не нужно проверять каждую кастомизацию вручную. Цепочка из семи звеньев сократилась до одного: мерчант настраивает страницу и сразу видит результат.</p>
+      </div>
+      <figure class="cs-fig cs-flow" data-rv>
+        <ol class="cs-chain is-after mono" aria-label="Цепочка после: Мерчант, Живая страница">
+          <li><span>Мерчант</span></li><li><span>Живая страница</span></li>
+        </ol>
+        <figcaption class="mono">Тот же запрос после: один шаг в панели</figcaption>
+      </figure>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-pay-custom-800.avif 800w, ../img/case-pay-custom-1200.avif 1200w, ../img/case-pay-custom-1600.avif 1600w, ../img/case-pay-custom-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-pay-custom-1600.webp" alt="Кастомайзер в панели мерчанта. Слева превью страницы оплаты картой для интернет-магазина: сумма, номер заказа, поля карты, лаймовая кнопка Pay now и «Назад в магазин». Справа панель настроек: пресет, брендовые цвета primary и secondary, связанные цвета страницы general и background, шрифт, переключатель «Детали заказа» и кнопка Save" width="1600" height="825" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Кастомайзер: пресет, брендовые и страничные цвета и шрифт, а рядом превью страницы</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h5">
+      <p class="cs-n mono" data-rv>05 — Эффект</p>
+      <div class="cs-body">
+        <h2 id="cp-h5" data-rv>До → после</h2>
+        <p data-rv>Результат мы отслеживали продуктовыми и бизнес-метриками: от скорости запуска до конверсии и лояльности мерчантов.</p>
+      </div>
+      <div class="cs-kpi" role="table" aria-label="KPI до и после" data-rv>
+        <div class="cs-kpi-row cs-kpi-head mono" role="row"><span role="columnheader">KPI</span><span role="columnheader">До</span><span role="columnheader">После</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>TTM</b><i class="mono">Time to market нового метода</i></span><span role="cell" class="k-was">~3–4 недели</span><span role="cell" class="k-now">2–3 дня</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Платёжные методы</b></span><span role="cell" class="k-was">~80</span><span role="cell" class="k-now">1000+</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Активные мерчанты</b></span><span role="cell" class="k-was">~120</span><span role="cell" class="k-now">~3000</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Внедрение кастомизации</b><i class="mono">мерчанты с кастомной страницей</i></span><span role="cell" class="k-was">&lt;15%</span><span role="cell" class="k-now">~90%</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>Lead time</b><i class="mono">от запроса на кастомизацию до готовой страницы</i></span><span role="cell" class="k-was">~2 недели</span><span role="cell" class="k-now">~15 минут</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>CR</b><i class="mono">конверсия платёжной страницы</i></span><span role="cell" class="k-was">68%</span><span role="cell" class="k-now">74%</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>CSAT</b><i class="mono">удовлетворённость мерчантов</i></span><span role="cell" class="k-was">3.5 / 5</span><span role="cell" class="k-now">4.6 / 5</span></div>
+        <div class="cs-kpi-row" role="row"><span role="cell"><b>NPS</b><i class="mono">Net Promoter Score мерчантов</i></span><span role="cell" class="k-was">+15</span><span role="cell" class="k-now">+42</span></div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h6">
+      <p class="cs-n mono" data-rv>06 — Итог</p>
+      <div class="cs-body">
+        <h2 id="cp-h6" data-rv>Доверие, которое конвертирует</h2>
+        <p data-rv>Продукт вырос с ~120 до ~3000 мерчантов и с ~80 до более чем 1000 методов, и ни дизайн, ни поддержка не стали узким местом. Около 90% мерчантов теперь пользуются кастомизацией: раньше это было слишком сложно, а теперь занимает минуты.</p>
+        <p data-rv>Конверсия тоже выросла, и за ней я вижу два эффекта. Страницы стали выглядеть современно даже без кастомизации, так что сразу видно: это не мошенничество. А кастомизированные страницы похожи на сайт самого мерчанта, поэтому покупатель не теряет доверия, когда открывается новая вкладка.</p>
+        <p data-rv>Удовлетворённость мерчантов мы измеряли по двум каналам: обратной связи через поддержку и опросу прямо в кастомайзере. CSAT и NPS заметно выросли: мерчантам удобно, и они остаются.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-pay-brands-800.avif 800w, ../img/case-pay-brands-1200.avif 1200w, ../img/case-pay-brands-1600.avif 1600w, ../img/case-pay-brands-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-pay-brands-1600.webp" alt="Одна и та же страница оплаты картой в четырёх стилях мерчантов: тёмно-зелёная с ярко-зелёной кнопкой Pay now, светло-лавандовая со шрифтом с засечками и фиолетовой кнопкой, просто белая с моноширинным шрифтом и чёрной кнопкой и тёмно-синяя с жёлтой кнопкой. Раскладка, поля и детали заказа во всех четырёх одинаковы" width="1600" height="1027" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Одна страница в четырёх брендах мерчантов: меняются цвета, шрифты и фон, раскладка остаётся</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cp-h7">
+      <p class="cs-n mono" data-rv>07 — Выводы</p>
+      <div class="cs-body">
+        <h2 id="cp-h7" class="sr-only">Что я вынес</h2>
+        <p class="cs-take" data-rv>Масштабируются системы и правила, а не экраны. Я не мог нарисовать тысячу методов или вручную проверить три тысячи кастомизаций, поэтому спроектировал ограничения, алгоритм и конфигуратор, которые делают это за команду.</p>
+        <p data-rv>Сильные продуктовые решения начинаются с того, что замечаешь узкое место раньше всех и приходишь к бизнесу с цифрами и планом, а не с жалобой.</p>
+      </div>
+    </section>
+
+    <footer class="cs-end">
+      <button type="button" class="btn btn-back" data-case-close aria-label="Назад к работам"><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span><span class="btn-l" data-scramble aria-hidden="true">Назад к работам</span></button>
+      <button type="button" class="btn btn-solid btn-fwd" data-case-next="paysuper-dashboard" aria-label="Следующий кейс: Merchant Dashboard"><span class="btn-l" data-scramble aria-hidden="true">Следующий кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button>
+    </footer>
+  </div>
+</article>
+
+<!-- ---------- case study: Merchant Dashboard, PaySuper (#case/paysuper-dashboard) ---------- -->
+<article class="case" id="case-paysuper" data-case="paysuper-dashboard" aria-labelledby="ps-title" tabindex="-1" hidden>
+  <div class="cs-bar">
+    <div class="wrap cs-bar-in">
+      <button type="button" class="cs-back mono" data-case-close><svg viewbox="0 0 12 12" aria-hidden="true"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><span data-scramble>Назад к работам</span></button>
+      <span class="cs-name mono" aria-hidden="true">Merchant Dashboard</span>
+      <a class="btn btn-solid btn-sm cs-contact" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Связаться со мной в Telegram"><span class="btn-l" data-scramble aria-hidden="true">Связаться со мной</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+    </div>
+    <span class="cs-prog" aria-hidden="true"></span>
+  </div>
+
+  <header class="wrap cs-hero">
+    <p class="proj-meta mono" data-rv><span>PaySuper</span><span>2021</span><span>Web</span></p>
+    <h1 class="cs-title" id="ps-title" data-rv style="--d:.06s">Merchant Dashboard</h1>
+    <p class="cs-dek" data-rv style="--d:.12s">Панель мерчанта для игровой платёжной платформы, где разработчик игры может проследить каждый доллар от покупки игроком до выплаты.</p>
+    <dl class="cs-facts" data-rv style="--d:.18s">
+      <div><dt class="mono">Роль</dt><dd>UI/UX Designer</dd></div>
+      <div><dt class="mono">Продукт</dt><dd>Панель мерчанта PaySuper, платёжной платформы для игр</dd></div>
+      <div><dt class="mono">Платформы</dt><dd>Web</dd></div>
+      <div><dt class="mono">Год</dt><dd>2021</dd></div>
+    </dl>
+  </header>
+
+  <figure class="wrap cs-cover" data-rv>
+    <img srcset="../img/paysuper-800.webp 800w, ../img/paysuper-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(94vw, 1348px)" src="../img/paysuper-1440.webp" alt="Панель мерчанта PaySuper: валовая выручка с НДС, тренды транзакций и ARPU, график выручки, топ проектов и топ стран, а сверху карточка транзакции и карточка подписки" width="1440" height="960" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="wrap cs-main">
+    <section class="cs-sec" aria-labelledby="ps-h1">
+      <p class="cs-n mono" data-rv>01 — Контекст</p>
+      <div class="cs-body">
+        <h2 id="ps-h1" data-rv>Платёжный движок без кабины пилота</h2>
+        <p data-rv>PaySuper делался под одну задачу: позволить игровой студии продавать по всему миру, не становясь платёжной компанией. Студия добавляла форму оплаты на свой сайт или в игровой клиент и продавала внутриигровые предметы, виртуальную валюту, игровые ключи и предзаказы. За формой стояли больше 1000 платёжных методов, 24 языка, НДС, который PaySuper брал на себя, и фиксированная комиссия 4%.</p>
+        <p data-rv>Движок был мощным, но студия никогда не трогает движок. Она трогает кабину пилота — место, где видит свои деньги. Моей задачей была эта панель: от первого графика до последнего поля выплаты.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h2">
+      <p class="cs-n mono" data-rv>02 — Проблема</p>
+      <div class="cs-body">
+        <h2 id="ps-h2" data-rv>Три вопроса от каждой студии</h2>
+        <p data-rv>Студия открывает панель с тремя вопросами. Сколько мы заработали? Что вычли? Когда придут деньги? За каждым ответом скрывается цепочка правил.</p>
+        <p data-rv>Платёж игрока становится валовой выручкой. PaySuper берёт комиссию за метод и фиксированную комиссию, НДС уходит в страну игрока, а остальное — чистая выручка. Раз в неделю транзакции собираются в отчёт по роялти. У студии есть пять дней, чтобы подтвердить его или открыть спор; после этого он подтверждается автоматически, и только тогда выплата уходит в банк.</p>
+        <p data-rv>Настройка — тоже цепочка. У проекта появляются опции продаж, опциям нужен webhook, а webhook должен пройти тест, прежде чем что-то пойдёт в продажу.</p>
+        <p data-rv>Интерфейс, который показывает только концы этих цепочек, даёт студии число, которое она не может объяснить. Поэтому цель была не в более красивом столбце. Нужно было показать саму цепочку: каждое удержание, каждый дедлайн, каждый следующий шаг.</p>
+      </div>
+      <figure class="cs-fig cs-diagram" data-rv>
+        <div class="cs-diagram-in">
+          <svg viewbox="0 0 688 440" role="img" aria-label="Путь денег в пять шагов и экран, который его показывает. Игрок платит в игровом клиенте или на сайте студии: «Транзакции» показывают каждый платёж со своим статусом. Вычитаются комиссии и НДС: валовая выручка минус комиссии PaySuper минус НДС равна чистой выручке, и карточка транзакции показывает всю цепочку плюс Refund. Еженедельный отчёт по роялти собирает транзакции недели в один отчёт: «Отчёты по роялти» показывают итоги и разбивку по играм. Пять дней на проверку: подтвердить или оспорить, молчание означает подтверждение; кнопки Dispute и Confirm стоят вверху отчёта. Выплата в банк отправляется автоматически, если автовыплаты включены, а «Выплаты» показывают детали и получателя каждой выплаты.">
+            <defs><marker id="ps-arrow" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="6" markerheight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-head"></path></marker></defs>
+            <text x="24" y="20" class="d-lane">Что происходит с деньгами</text>
+            <text x="406" y="20" class="d-lane">Где студия это видит</text>
+            <g class="d-edge">
+              <path d="M189 100V124" marker-end="url(#ps-arrow)"></path><path d="M189 180V204" marker-end="url(#ps-arrow)"></path>
+              <path d="M189 260V284" marker-end="url(#ps-arrow)"></path><path d="M189 340V364" marker-end="url(#ps-arrow)"></path>
+              <path d="M354 72H406" stroke-dasharray="4 4" marker-end="url(#ps-arrow)"></path><path d="M354 152H406" stroke-dasharray="4 4" marker-end="url(#ps-arrow)"></path>
+              <path d="M354 232H406" stroke-dasharray="4 4" marker-end="url(#ps-arrow)"></path><path d="M354 312H406" stroke-dasharray="4 4" marker-end="url(#ps-arrow)"></path>
+              <path d="M354 392H406" stroke-dasharray="4 4" marker-end="url(#ps-arrow)"></path>
+            </g>
+            <rect x="24" y="44" width="330" height="56" class="d-box"></rect><text x="40" y="68" class="d-t">Игрок платит</text><text x="40" y="86" class="d-sub" style="font-size:10px">в игровом клиенте или на сайте студии</text>
+            <rect x="406" y="44" width="258" height="56" class="d-box is-screen"></rect><text x="422" y="68" class="d-t">Транзакции</text><text x="422" y="86" class="d-sub" style="font-size:10px">каждый платёж со своим статусом</text>
+            <rect x="24" y="124" width="330" height="56" class="d-box"></rect><text x="40" y="148" class="d-t">Вычитаются комиссии и НДС</text><text x="40" y="166" class="d-sub" style="font-size:10px">валовая выручка − комиссии PaySuper − НДС = чистая выручка</text>
+            <rect x="406" y="124" width="258" height="56" class="d-box is-screen"></rect><text x="422" y="148" class="d-t">Карточка транзакции</text><text x="422" y="166" class="d-sub" style="font-size:10px">вся цепочка плюс Refund</text>
+            <rect x="24" y="204" width="330" height="56" class="d-box"></rect><text x="40" y="228" class="d-t">Еженедельный отчёт по роялти</text><text x="40" y="246" class="d-sub" style="font-size:10px">транзакции недели, собранные в один отчёт</text>
+            <rect x="406" y="204" width="258" height="56" class="d-box is-screen"></rect><text x="422" y="228" class="d-t">Отчёты по роялти</text><text x="422" y="246" class="d-sub" style="font-size:10px">итоги и разбивка по играм</text>
+            <rect x="24" y="284" width="330" height="56" class="d-box"></rect><text x="40" y="308" class="d-t">Пять дней на проверку</text><text x="40" y="326" class="d-sub" style="font-size:10px">подтвердить или оспорить; молчание означает подтверждение</text>
+            <rect x="406" y="284" width="258" height="56" class="d-box is-key"></rect><text x="422" y="308" class="d-t is-key">Dispute и Confirm</text><text x="422" y="326" class="d-sub is-key" style="font-size:10px">две кнопки вверху отчёта</text>
+            <rect x="24" y="364" width="330" height="56" class="d-box"></rect><text x="40" y="388" class="d-t">Выплата в банк</text><text x="40" y="406" class="d-sub" style="font-size:10px">отправляется автоматически, если автовыплаты включены</text>
+            <rect x="406" y="364" width="258" height="56" class="d-box is-screen"></rect><text x="422" y="388" class="d-t">Выплаты</text><text x="422" y="406" class="d-sub" style="font-size:10px">детали и получатель каждой выплаты</text>
+          </svg>
+        </div>
+        <figcaption class="mono">У каждого шага денег студии есть экран, который его показывает, а у единственного решения в цепочке, на четвёртом шаге, — свои две кнопки<span class="cs-swipe"> · смахните, чтобы увидеть всё</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h3">
+      <p class="cs-n mono" data-rv>03 — Структура</p>
+      <div class="cs-body">
+        <h2 id="ps-h3" data-rv>Карта до экранов</h2>
+        <p data-rv>Я начал с карты, а не с экранов. В биллинге PaySuper были десятки сущностей: проекты, продукты, ключи, платёжные ссылки, заказы, возвраты, отчёты по роялти, выплаты, подписки. Студия мыслит не сущностями, а задачами. Поэтому я сгруппировал всё вокруг трёх задач, и они стали восемью разделами в сайдбаре.</p>
+      </div>
+      <div class="cs-tbl" style="--cols:minmax(0,.7fr) minmax(0,1.1fr) minmax(0,1.2fr)" role="table" aria-label="Три задачи, их разделы в сайдбаре и вопрос, на который они отвечают" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader">Задача</span><span role="columnheader">Разделы</span><span role="columnheader">На какой вопрос отвечает</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Увидеть бизнес</span><span role="cell" data-l="Разделы">Дашборд, Клиенты</span><span role="cell" data-l="На какой вопрос отвечает">Как у нас дела и кто нам платит?</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Продавать</span><span role="cell" data-l="Разделы">Проекты, Платёжные ссылки, Подписки</span><span role="cell" data-l="На какой вопрос отвечает">Что мы продаём и готово ли это к запуску?</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Получать деньги</span><span role="cell" data-l="Разделы">Транзакции, Отчёты по роялти, Выплаты</span><span role="cell" data-l="На какой вопрос отвечает">Где наши деньги и когда они придут?</span></div>
+      </div>
+      <div class="cs-body cs-after">
+        <p data-rv>Дальше у каждой страницы появился один и тот же скелет. Сверху студия и статус её аккаунта. Слева разделы. Затем заголовок страницы с одним главным действием справа, фильтры (поиск, даты, тип отчёта, экспорт) и данные. Освоив одну страницу, студия читает все остальные.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h4">
+      <p class="cs-n mono" data-rv>04 — Решения</p>
+      <div class="cs-body">
+        <h2 id="ps-h4" data-rv>Шесть решений, которые сделали деньги читаемыми</h2>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Вся цепочка на одном экране.</strong> Карточка транзакции показывает, как платёж игрока стал деньгами студии: сумма заказа, списание, валовая выручка, комиссия за метод и фиксированная комиссия PaySuper, НДС и в конце чистая выручка. Refund — на том же экране. Карточка открывается поверх списка, с опцией открыть в новой вкладке, так что проверка десяти транзакций не означает десять раз потерять своё место.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-ps-transaction-800.avif 800w, ../img/case-ps-transaction-1200.avif 1200w, ../img/case-ps-transaction-1600.avif 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-ps-transaction-1600.webp" alt="Панель PaySuper со списком выплат, затемнённым за карточкой транзакции: транзакция 6261507, processed, test; uid заказа, дата платежа, проект, продукт, метод оплаты и страна; затем общая сумма заказа, общее списание, валовая выручка, комиссия за метод и фиксированная комиссия, итого комиссии, НДС и чистая выручка, исходная транзакция и кнопки Open in new tab и Refund" width="1600" height="902" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Транзакция поверх списка выплат: каждое удержание от валовой до чистой, и Refund там, где возникает вопрос</figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">02</span><div><strong>Правило живёт рядом с данными.</strong> Внизу сайдбара на каждой странице короткая заметка с её правилом. Отчёты по роялти: подтвердите за пять дней или откройте спор, иначе отчёт подтвердится автоматически. Проекты: опция продаж идёт в продажу только после успешного теста webhook. Выплаты: автовыплаты включены, и вот где это меняется. Ответы, которые дала бы поддержка, теперь стоят в интерфейсе.</div></li>
+          <li><span class="mono">03</span><div><strong>У решения есть свои кнопки.</strong> Отчёт по роялти — не документ для чтения, а решение, которое нужно принять. Поэтому Dispute и Confirm стоят вверху, рядом со статусом и периодом. Ниже итоги — от НДС до rolling reserve, — и разбивка по играм и странам, чтобы студия могла проверить отчёт, прежде чем соглашаться с ним.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-ps-royalty-800.avif 800w, ../img/case-ps-royalty-1200.avif 1200w, ../img/case-ps-royalty-1600.avif 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-ps-royalty-1600.webp" alt="Отчёт по роялти в статусе pending за 5–12 февраля 2021 года, с кнопками Dispute и Confirm вверху; вкладки Summary и Transactions report; итоги по валюте отчёта, транзакциям, НДС, корректировкам, общему итогу и rolling reserve; таблица по играм и странам с продажами конечным пользователям и комиссиями, возвратами, НДС и долей лицензии; в сайдбаре заметка о том, что отчёт нужно подтвердить или оспорить за пять дней" width="1600" height="994" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Еженедельный отчёт по роялти: статус и решение наверху, итоги и разбивка по играм ниже</figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">04</span><div><strong>Язык игр, а не биллинга.</strong> Опции продаж названы так, как продают студии: виртуальные предметы, виртуальная валюта, игровые ключи, простая форма оплаты. У виртуальной валюты есть название и сообщение об успехе на каждом языке, с красной точкой на отсутствующем переводе, цена в каждой валюте, лимиты покупки и выбор между дробными и целыми суммами. Игровые ключи учитываются по пакету, DRM-платформе и остатку ключей на складе.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-ps-currency-800.avif 800w, ../img/case-ps-currency-1200.avif 1200w, ../img/case-ps-currency-1600.avif 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-ps-currency-1600.webp" alt="Два экрана. Игровые ключи: таблица пакетов с SKU, DRM-платформой и доступными ключами. Виртуальная валюта: название и сообщение об успехе с языковыми тегами EN, RU, IT и CA и красными точками на отсутствующих переводах, цена в каждой валюте, минимальная и максимальная сумма покупки и выбор между дробными и целыми значениями" width="1600" height="955" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Игровые ключи по пакету, DRM-платформе и остатку; виртуальная валюта с локализацией, ценой в каждой валюте и лимитами покупки</figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">05</span><div><strong>Интеграция как тест, а не инструкция.</strong> Ни одна продажа не идёт в продажу, пока сервер студии не отвечает правильно на webhook’и PaySuper. Вкладка Webhooks собирает для этого всё: URL, режим (default или pre-approval), секретный ключ и встроенный тест для каждой опции продаж. Разработчик вводит пользователя, сумму и валюту и нажимает Test. Запуск в продакшн стал шагом в интерфейсе, а не главой в документации.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-ps-webhooks-800.avif 800w, ../img/case-ps-webhooks-1200.avif 1200w, ../img/case-ps-webhooks-1600.avif 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-ps-webhooks-1600.webp" alt="Вкладка Webhooks проекта: ID мерчанта и проекта, URL обработки платежа, режим webhook, default или pre-approval, секретный ключ с кнопкой сгенерировать новый, переключатель Enable webhooks и Save; ниже вкладки simple checkout, виртуальная валюта, виртуальные предметы и игровые ключи, с полями user ID, transaction ID, сумма и валюта и кнопкой Test" width="1600" height="1082" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Вкладка Webhooks: URL, режим, секретный ключ и тест для каждой опции продаж</figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">06</span><div><strong>Аналитика, на которую студия может действовать.</strong> Дашборд открывается валовой выручкой, НДС, транзакциями и ARPU, у каждого свой график тренда, затем топ игр, топ стран и последние платежи. Платёжная ссылка считает свои клики, платежи и конверсию и разбивает выручку по UTM source, campaign и medium. Маркетолог видит, какая кампания окупилась, не экспортируя ни одного файла.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-ps-links-800.avif 800w, ../img/case-ps-links-1200.avif 1200w, ../img/case-ps-links-1600.avif 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-ps-links-1600.webp" alt="Два экрана. Платёжная ссылка: валовая выручка, конверсия, платежи и общее число кликов, топ проектов и источников, статистика UTM по source, campaign и medium. Клиенты: число клиентов с долями новых, вернувшихся и потерянных, график, средние на клиента и таблица клиентов со страной, языком, выручкой, заказами и последним заказом" width="1600" height="760" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Платёжная ссылка с конверсией и выручкой по UTM source, campaign и medium, и страница клиентов</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h5">
+      <p class="cs-n mono" data-rv>05 — Визуальный язык</p>
+      <div class="cs-body">
+        <h2 id="ps-h5" data-rv>Один акцент — одно значение</h2>
+        <p data-rv>Панель говорит на визуальном языке PaySuper: чёрный шрифт на белом, тонкие серые разделители и один фиолетовый акцент (#5B4CF5). Я дал этому акценту одну работу. Он отмечает одно главное действие на странице: Create project, Refund, Confirm, Save, Test. Куда бы ни посмотрела студия, фиолетовая кнопка отвечает на вопрос «что мне здесь делать?»</p>
+        <p data-rv>У статусов появилась своя система: точка плюс слово, одинаково в транзакциях, отчётах, ключах и подписках. Зелёная — подтверждено, жёлтая — в ожидании, красная — спор, полая серая точка — отменено. Столбец из пятидесяти строк можно за секунду просканировать на проблемы, а слово сохраняет читаемость без цвета.</p>
+        <p data-rv>Панель — это в основном таблицы, поэтому таблицам и досталось место. Ключевые страницы имеют раскладки под 1600 и 1024 px, а сайдбар сворачивается до иконок. Маленькая ссылка «Feedback about this page?» в шапке превратила каждый экран в канал для следующей итерации.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h6">
+      <p class="cs-n mono" data-rv>06 — Итог</p>
+      <div class="cs-body">
+        <h2 id="ps-h6" data-rv>Весь цикл студии на экране</h2>
+        <p data-rv>Больше 40 экранов покрыли весь цикл студии — от создания проекта до получения выплаты: дашборд, проекты с четырьмя опциями продаж, webhook’и, платёжные ссылки, подписки, клиенты, транзакции, отчёты по роялти, выплаты и профиль компании. Биллинговая логика PaySuper стала тем, что студия видит на экране, а не тем, о чём ей приходится рассказывать.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="ps-h7">
+      <p class="cs-n mono" data-rv>07 — Выводы</p>
+      <div class="cs-body">
+        <h2 id="ps-h7" class="sr-only">Что я вынес</h2>
+        <p class="cs-take" data-rv>В платёжном продукте каждое число должно объяснять себя.</p>
+        <p data-rv>Чистая выручка без цепочки за ней — это будущий тикет в поддержку, поэтому цепочке место на экране.</p>
+        <p data-rv>Правилу место рядом с данными, которыми оно управляет. Пять дней на подтверждение отчёта — это предложение в сайдбаре, а не абзац в справочном центре.</p>
+        <p data-rv>Интерфейс должен говорить на языке клиента. Студии продают ключи, монеты и предметы, а не «продукты с ценовой группой». Когда слова совпадают с их миром, сложная система начинает казаться простой.</p>
+      </div>
+    </section>
+
+    <footer class="cs-end">
+      <button type="button" class="btn btn-back" data-case-close aria-label="Назад к работам"><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span><span class="btn-l" data-scramble aria-hidden="true">Назад к работам</span></button>
+      <button type="button" class="btn btn-solid btn-fwd" data-case-next="unlimit-accounts" aria-label="Следующий кейс: Unlimit Accounts"><span class="btn-l" data-scramble aria-hidden="true">Следующий кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button>
+    </footer>
+  </div>
+</article>
+
+<!-- ---------- case study: Lending Protocol (#case/stable-lending) ---------- -->
+<article class="case" id="case-lending" data-case="stable-lending" aria-labelledby="cl-title" tabindex="-1" hidden>
+  <div class="cs-bar">
+    <div class="wrap cs-bar-in">
+      <button type="button" class="cs-back mono" data-case-close><svg viewbox="0 0 12 12" aria-hidden="true"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg><span data-scramble>Назад к работам</span></button>
+      <span class="cs-name mono" aria-hidden="true">Lending Protocol</span>
+      <a class="btn btn-solid btn-sm cs-contact" href="https://t.me/yakovbronnikov" target="_blank" rel="noopener" aria-label="Связаться со мной в Telegram"><span class="btn-l" data-scramble aria-hidden="true">Связаться со мной</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></a>
+    </div>
+    <span class="cs-prog" aria-hidden="true"></span>
+  </div>
+
+  <header class="wrap cs-hero">
+    <p class="proj-meta mono" data-rv><span>Stable.com</span><span>2026</span><span>Web</span></p>
+    <h1 class="cs-title" id="cl-title" data-rv style="--d:.06s">Lending Protocol</h1>
+    <p class="cs-dek" data-rv style="--d:.12s">Крипто-кредиты и депозиты для тех, кто не эксперт в DeFi: сначала выбор протокола, затем риск, который может прочитать любой.</p>
+    <dl class="cs-facts" data-rv style="--d:.18s">
+      <div><dt class="mono">Роль</dt><dd>Product Designer, вместе с продуктовой аналитикой и продакт-менеджментом</dd></div>
+      <div><dt class="mono">Продукт</dt><dd>Крипто-кредиты и депозиты внутри Stable.com</dd></div>
+      <div><dt class="mono">Платформы</dt><dd>Веб на десктопе и мобильном, светлая и тёмная темы</dd></div>
+      <div><dt class="mono">Год</dt><dd>2026, от идеи до передачи в разработку</dd></div>
+    </dl>
+  </header>
+
+  <figure class="wrap cs-cover" data-rv>
+    <img srcset="../img/stable-800.webp 800w, ../img/stable-1440.webp 1440w" sizes="(max-width: 600px) 100vw, min(94vw, 1348px)" src="../img/stable-1440.webp" alt="Lending Protocol: обзор займа, новый заём со здоровьем кредита и успешный заём" width="1440" height="960" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="wrap cs-main">
+    <section class="cs-sec" aria-labelledby="cl-h1">
+      <p class="cs-n mono" data-rv>01 — Контекст</p>
+      <div class="cs-body">
+        <h2 id="cl-h1" data-rv>Деньги, которые просто лежат</h2>
+        <p data-rv>Stable.com умел три вещи: покупать стейблкоины, продавать их и менять один на другой. Пользователь переводил доллары в крипту, а потом деньги просто лежали на балансе. Следующий шаг напрашивался сам: заставить эти деньги работать. Положить стейблкоины под процент или взять заём под крипту, не продавая её.</p>
+        <p data-rv>Так появилась идея <strong>протокола кредитования</strong>. Я присоединился в 2026 году, когда у проекта не было ничего, кроме этой идеи: ни выбранной технологии, ни требований, ни экранов. Формально я был product designer, но на стадии идеи дизайн начинается задолго до макетов, поэтому мне пришлось отвечать и на вопросы аналитика, и на вопросы продакт-менеджера.</p>
+        <p data-rv>Сложность была не в количестве экранов, а в природе продукта. DeFi-кредитование говорит на языке <strong>LTV, health factor и liquidation threshold</strong>. Ошибка в интерфейсе стоит денег, а не лишнего клика: если цена залога упадёт слишком сильно, протокол автоматически продаст его часть, и человек потеряет средства. Задача: пользователь без опыта в DeFi должен с первого взгляда видеть, сколько он заработает, сколько может занять и в какой момент рискует потерять залог.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-lending-before-800.avif 800w, ../img/case-lending-before-1200.avif 1200w, ../img/case-lending-before-1600.avif 1600w, ../img/case-lending-before-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-lending-before-1600.webp" alt="Две формы Stable.com на тёмном фоне с вкладками Swap, Sell и Buy. Swap: 100 USDT в USDT в сети Ethereum, адрес кошелька, кнопка Review swap, проскальзывание, примерное время и общая комиссия. Sell: 100 долларов США в USDT, способ выплаты — банковская карта, кнопка Continue, комиссия за обработку и курс" width="1600" height="967" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Stable.com до кредитования: покупка, продажа и обмен стейблкоинов</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h2">
+      <p class="cs-n mono" data-rv>02 — Протокол</p>
+      <div class="cs-body">
+        <h2 id="cl-h2" data-rv>Один протокол или два</h2>
+        <p data-rv>Первый большой вопрос был не об интерфейсе, а о фундаменте: на каком протоколе строить. В шорт-листе было три кандидата, и остались два лидера рынка — <strong>Aave v3</strong> и <strong>Morpho</strong>. А ещё была заманчивая идея со стороны бизнеса: почему бы не взять оба и не показать пользователю лучшую ставку?</p>
+        <p data-rv>Я разобрал оба протокола не как разработчик, а как дизайнер: какую картину мира каждый из них навязывает пользователю? Оказалось, что под одними и теми же словами — депозит, залог, ликвидация — живут две разные логики.</p>
+      </div>
+      <div class="cs-tbl" style="--cols:minmax(0,.75fr) minmax(0,1fr) minmax(0,1fr)" role="table" aria-label="Сравнение Aave v3 и Morpho" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader"></span><span role="columnheader">Aave v3</span><span role="columnheader">Morpho</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Структура</span><span role="cell" data-l="Aave v3">Один общий пул: весь залог аккаунта работает вместе</span><span role="cell" data-l="Morpho">Изолированные рынки: пара «один залог → один заём» со своим оракулом и порогом</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Риск заёмщика</span><span role="cell" data-l="Aave v3">Один health factor на весь аккаунт</span><span role="cell" data-l="Morpho">У каждой позиции свой порог ликвидации (LLTV)</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Ликвидация</span><span role="cell" data-l="Aave v3">Когда health factor падает ниже 1; обычно сразу до 50% долга</span><span role="cell" data-l="Morpho">Когда LTV достигает LLTV; позиция может быть закрыта полностью</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Параметры риска</span><span role="cell" data-l="Aave v3">Меняются голосованием управления</span><span role="cell" data-l="Morpho">Фиксируются при создании рынка</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader">Вкладчик</span><span role="cell" data-l="Aave v3">Кладёт актив в пул и получает aTokens</span><span role="cell" data-l="Morpho">Кладёт его в vault; куратор распределяет деньги по рынкам</span></div>
+      </div>
+      <p class="cs-src mono" data-rv>Источники: <a href="https://aave.com/docs/developers/aave-v3/overview" target="_blank" rel="noopener">документация Aave v3</a>, <a href="https://otomato.xyz/blog/morpho-vs-aave" target="_blank" rel="noopener">Morpho vs Aave</a></p>
+      <div class="cs-body cs-after">
+        <p data-rv>Совмещение обоих заставило бы пользователя держать в голове две модели риска. В одной карточке запас прочности — одно число на весь аккаунт, в следующей — по числу на каждый заём. Для продукта, главная задача которого — объяснить риск, это худший случай. Для команды это означало двойную интеграцию, двойной мониторинг рисков и вдвое больше крайних случаев.</p>
+        <p data-rv>Я предложил остаться на <strong>Morpho</strong> и не объединять протоколы, по четырём причинам:</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Понятная ментальная модель.</strong> Изолированный рынок — это «один заём, один залог», как в банке. Падение одного актива не затрагивает другие позиции.</div></li>
+          <li><span class="mono">02</span><div><strong>Простой депозит.</strong> Vault даёт вкладчику сценарий «положи и зарабатывай», а профессиональный куратор распределяет деньги по рынкам.</div></li>
+          <li><span class="mono">03</span><div><strong>Стабильные условия.</strong> Параметры рынка не изменятся голосованием посреди займа, поэтому их проще объяснить и обещать.</div></li>
+          <li><span class="mono">04</span><div><strong>Проверено в массовых продуктах.</strong> Coinbase, Ledger и Crypto.com уже строят кредиты и депозиты на Morpho; подробнее — в следующем разделе.</div></li>
+        </ol>
+        <p data-rv>Бизнес принял аргументы. Вместо «лучшей ставки на рынке» мы выбрали понятный риск, и это решение определило весь дизайн, который последовал.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h3">
+      <p class="cs-n mono" data-rv>03 — Исследование</p>
+      <div class="cs-body">
+        <h2 id="cl-h3" data-rv>Как это упаковали другие</h2>
+        <p data-rv>Чтобы рекомендация протокола не осталась теорией, я посмотрел, как компании с той же аудиторией, что у Stable.com, — люди с криптой, но не эксперты в DeFi, — встроили кредиты и депозиты в свои приложения. Отдельно я изучил профессиональные интерфейсы самих Aave и Morpho как антипример: все числа протокола на экране разом, и новичок в них тонет.</p>
+      </div>
+      <div class="cs-tbl is-wide" style="--cols:minmax(0,.7fr) minmax(0,.75fr) minmax(0,1.2fr) minmax(0,1.45fr)" role="table" aria-label="Как другие продукты упаковывают кредиты и депозиты" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader">Продукт</span><span role="columnheader">Протокол</span><span role="columnheader">Что предлагает</span><span role="columnheader">Что я взял для Stable.com</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><a href="https://morpho.org/stories/coinbase/" target="_blank" rel="noopener">Coinbase</a></span><span role="cell" data-l="Протокол">Morpho, сеть Base</span><span role="cell" data-l="Что предлагает">Займы USDC под BTC, ETH и другие активы; депозиты USDC через vault’ы куратора</span><span role="cell" data-l="Что я взял для Stable.com">Протокол невидим: «занять USDC под BTC», а не «рынок cbBTC/USDC». Нет графика погашения: возвращайте, когда удобно</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><a href="https://morpho.org/stories/ledger" target="_blank" rel="noopener">Ledger Wallet</a></span><span role="cell" data-l="Протокол">Morpho</span><span role="cell" data-l="Что предлагает">Раздел Earn: доходность на USDC и USDT</span><span role="cell" data-l="Что я взял для Stable.com">Покупка, обмен и заработок процентов в одном приложении: ровно путь пользователя Stable.com</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><a href="https://finance.yahoo.com/news/crypto-com-launch-crypto-lending-083118564.html" target="_blank" rel="noopener">Crypto.com</a></span><span role="cell" data-l="Протокол">Morpho, сеть Cronos</span><span role="cell" data-l="Что предлагает">Доходность на стейблкоинах и займы под ETH и BTC</span><span role="cell" data-l="Что я взял для Stable.com">Кредитование живёт внутри основного интерфейса, без отдельного кошелька или платформы</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><a href="https://www.theblock.co/amp/post/379080/aave-labs-high-yield-savings-app-insurance-backed-protection-deposits-1-million" target="_blank" rel="noopener">Aave App</a></span><span role="cell" data-l="Протокол">Aave</span><span role="cell" data-l="Что предлагает">Сберегательный счёт в стейблкоинах, который можно пополнить картой</span><span role="cell" data-l="Что я взял для Stable.com">Метафора «сберегательного счёта» для депозитов: заработок вместо жаргона APY</span></div>
+      </div>
+      <div class="cs-body cs-after">
+        <p data-rv>Из этого вышли три вывода, которые позже стали принципами дизайна:</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Продавать задачу, а не протокол.</strong> Ни один из массовых продуктов не заставляет выбирать рынок или vault; пользователь выбирает «заработать» или «занять».</div></li>
+          <li><span class="mono">02</span><div><strong>Кредитование продолжает основной сценарий.</strong> Купить, обменять, заработать проценты: одна цепочка в одном продукте.</div></li>
+          <li><span class="mono">03</span><div><strong>Хуже всего объяснён риск.</strong> Страница займов Coinbase описывает его одной фразой в процентах: LTV должен оставаться ниже 86%, иначе залог продадут (<a href="https://www.coinbase.com/en-gb/loans" target="_blank" rel="noopener">источник</a>). Для человека без опыта в DeFi это абстракция. Здесь я увидел шанс сделать лучше рынка.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h4">
+      <p class="cs-n mono" data-rv>04 — Сценарии использования</p>
+      <div class="cs-body">
+        <h2 id="cl-h4" data-rv>От идеи к карте сценариев</h2>
+        <p data-rv>Дальше я собрал бизнес-требования. Не только «что» — займы и депозиты, — но и «как»: кредитование должно ощущаться частью Stable.com, а не прикрученным DeFi-терминалом. Тот же язык, тот же визуальный стиль, та же логика, что у покупки, продажи и обмена.</p>
+        <p data-rv>Требования выросли в <strong>сценарии использования</strong>. Каждый я описал как сценарий с предусловиями, шагами, ошибками и крайними случаями, чтобы дизайн, разработка и тестирование могли работать по ним одновременно. Крайние случаи здесь не формальность: ставка по займу плавающая, цена залога может измениться между котировкой и подтверждением, а депозит можно вывести только в пределах доступной ликвидности.</p>
+        <p data-rv>Раскладывая сценарии, я заметил главное: <strong>для заёмщика самый важный сценарий — не получить заём, а жить с ним</strong>. Следить за запасом прочности и вовремя реагировать, когда цена залога падает. Этот цикл стал центром дизайна.</p>
+      </div>
+      <figure class="cs-fig cs-diagram" data-rv>
+        <div class="cs-diagram-in">
+          <svg viewbox="24 0 688 348" role="img" aria-label="Карта сценариев. Вкладчик: внести депозит, начисляются проценты, вывести. Заёмщик: рассчитать и занять, следить за запасом, погасить и вернуть залог. Когда цена залога падает, появляется предупреждение — запас прочности сокращается. Заёмщик добавляет залог или гасит часть, и запас восстановлен; без реакции часть залога ликвидируется.">
+            <defs><marker id="cl-arrow" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="6" markerheight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-head"></path></marker></defs>
+            <text x="24" y="30" class="d-lane">Вкладчик</text>
+            <line x1="24" x2="712" y1="114" y2="114" class="d-grid"></line>
+            <text x="24" y="142" class="d-lane">Заёмщик</text>
+            <g class="d-edge">
+              <path d="M224 70H268" marker-end="url(#cl-arrow)"></path><path d="M468 70H512" marker-end="url(#cl-arrow)"></path>
+              <path d="M224 178H268" marker-end="url(#cl-arrow)"></path><path d="M468 178H512" marker-end="url(#cl-arrow)"></path>
+              <path d="M340 202V272" marker-end="url(#cl-arrow)"></path>
+              <path d="M268 300H224" stroke-dasharray="4 4" marker-end="url(#cl-arrow)"></path>
+              <path d="M468 300H512" marker-end="url(#cl-arrow)"></path>
+              <path d="M560 272V237H400V202" marker-end="url(#cl-arrow)"></path>
+            </g>
+            <text x="332" y="241" text-anchor="end" class="d-note">цена залога падает</text>
+            <text x="480" y="229" text-anchor="middle" class="d-note">запас восстановлен</text>
+            <rect x="24" y="46" width="200" height="48" class="d-box"></rect><text x="124" y="74" text-anchor="middle" class="d-t">внести депозит</text>
+            <rect x="268" y="46" width="200" height="48" class="d-box"></rect><text x="368" y="74" text-anchor="middle" class="d-t">начисляются проценты</text>
+            <rect x="512" y="46" width="200" height="48" class="d-box"></rect><text x="612" y="74" text-anchor="middle" class="d-t">вывести</text>
+            <rect x="24" y="154" width="200" height="48" class="d-box"></rect><text x="124" y="182" text-anchor="middle" class="d-t">рассчитать и занять</text>
+            <rect x="268" y="154" width="200" height="48" class="d-box is-key"></rect><text x="368" y="182" text-anchor="middle" class="d-t is-key">следить за запасом</text>
+            <rect x="512" y="154" width="200" height="48" class="d-box"></rect><text x="612" y="182" text-anchor="middle" class="d-t">погасить, вернуть залог</text>
+            <rect x="24" y="272" width="200" height="56" class="d-box is-bad"></rect><text text-anchor="middle" class="d-t is-bad"><tspan x="124" y="297">Без реакции: часть залога</tspan><tspan x="124" y="315">ликвидируется</tspan></text>
+            <rect x="268" y="272" width="200" height="56" class="d-box is-warn"></rect><text text-anchor="middle" class="d-t"><tspan x="368" y="297">предупреждение</tspan><tspan x="368" y="315">запас прочности сокращается</tspan></text>
+            <rect x="512" y="272" width="200" height="56" class="d-box is-good"></rect><text text-anchor="middle" class="d-t"><tspan x="612" y="297">Добавить залог</tspan><tspan x="612" y="315">или погасить часть</tspan></text>
+          </svg>
+        </div>
+        <figcaption class="mono">Карта сценариев: для заёмщика в центре цикл риска, а не сам заём<span class="cs-swipe"> · смахните, чтобы увидеть всё</span></figcaption>
+      </figure>
+      <div class="cs-body cs-after">
+        <p data-rv>Когда цена залога падает, пользователь получает предупреждение и возвращает заём в безопасную зону. Без реакции протокол ликвидирует часть залога — и именно этого исхода дизайн должен не допустить.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h5">
+      <p class="cs-n mono" data-rv>05 — Черновики</p>
+      <div class="cs-body">
+        <h2 id="cl-h5" data-rv>Показать риск, не пугая</h2>
+        <p data-rv>В черновиках я столкнул два противоположных концепта. Первый — <strong>«про-дашборд»</strong> в духе интерфейсов самих протоколов: все параметры позиции на одном экране. Второй — <strong>«финансовый продукт»</strong>: депозит похож на сберегательный счёт, заём — на банковский кредит, а детали протокола открываются по запросу. Победил второй. Он продолжал язык Stable.com и отвечал на главную находку исследования: риск нужно объяснять, а не просто показывать.</p>
+        <p data-rv>Из этого концепта выросли шесть ключевых решений:</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div><strong>Язык задачи, а не протокола.</strong> Кнопки говорят Earn и Borrow; протокольное Supply не появляется никогда. Слова вроде Morpho, vault и LLTV живут в блоке «How it works», а не в основном потоке.</div></li>
+          <li><span class="mono">02</span><div><strong>Риск в деньгах, а не в коэффициентах.</strong> Вместо health factor — шкала «запас до ликвидации» с тремя зонами и ценой залога, при которой начнётся ликвидация: «Если BTC упадёт до $61 400, часть вашего залога продадут».</div></li>
+          <li><span class="mono">03</span><div><strong>Безопасное значение по умолчанию.</strong> Калькулятор займа стартует с суммы в зелёной зоне, а не с максимума. Чтобы занять больше, пользователь сознательно двигает ползунок и видит, как сокращается запас.</div></li>
+          <li><span class="mono">04</span><div><strong>Всё видно до подтверждения.</strong> Как только введена сумма, считаются ставка, месячная стоимость займа и цена ликвидации. Экран подтверждения повторяет всё это в одной сводке.</div></li>
+          <li><span class="mono">05</span><div><strong>Честная плавающая ставка.</strong> Ставка подписана «сейчас», рядом — её недавняя история. Никто не должен узнавать постфактум, что ставка выросла.</div></li>
+          <li><span class="mono">06</span><div><strong>Предупреждение до ликвидации.</strong> Когда заём уходит в жёлтую или красную зону, приходит уведомление с кнопками Add collateral и Repay part. Исправить — одно касание.</div></li>
+        </ol>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-lending-earn-800.avif 800w, ../img/case-lending-earn-1200.avif 1200w, ../img/case-lending-earn-1600.avif 1600w, ../img/case-lending-earn-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-lending-earn-1600.webp" alt="Два экрана Earn на тёмном фоне. Первый: заголовок «Начните зарабатывать на своих активах», список стейблкоинов с текущим APY и балансом по каждому, кнопка «Сделать первый депозит». Второй: новый депозит 100 USDC с шорткатами 25, 50, 75 процентов и Max, текущий APY 5.45 процента, кнопка Review deposit и примерный заработок за год и за месяц" width="1600" height="975" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Earn, короткий путь: выбрать актив, ввести сумму и увидеть заработок до депозита</figcaption>
+      </figure>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-lending-loan-800.avif 800w, ../img/case-lending-loan-1200.avif 1200w, ../img/case-lending-loan-1600.avif 1600w, ../img/case-lending-loan-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-lending-loan-1600.webp" alt="Три экрана займа на тёмном фоне. «Вывести залог»: текущая позиция, пресеты целевого LTV 50, 60 и 70 процентов и шкала здоровья займа от текущего LTV до LTV ликвидации. «Обзор вывода»: сумма, LTV с 41 до 50 процентов, цена ликвидации до и после, примечание о риске и кнопка Confirm in wallet. Позиция займа WETH и USDC: шкала здоровья займа и четыре действия — «добавить залог» и «погасить долг» помечены как снижающие риск, «вывести» и «занять ещё» — как повышающие" width="1600" height="770" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Управление займом: пресеты целевого LTV, шкала здоровья, цена ликвидации до и после и каждое действие с пометкой риска</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h6">
+      <p class="cs-n mono" data-rv>06 — Сборка</p>
+      <div class="cs-body">
+        <h2 id="cl-h6" data-rv>Дизайн-система и AI-агенты</h2>
+        <p data-rv>Кредитование не начиналось с чистого листа. У меня уже была <strong>дизайн-система Stable.com</strong>, на которой я собрал покупку, продажу и обмен. Я добавил только недостающее: шкалу запаса прочности, карточку займа, калькулятор займа, блок плавающей ставки. Новые компоненты работали в светлой и тёмной темах, на десктопе и мобильном с самого начала.</p>
+        <p data-rv>Макеты собирали <strong>AI-агенты</strong>. Сценарии использования жили в Confluence таблицей с отдельной колонкой UI. Агент брал сценарий и собирал поток в Figma только из готовых компонентов системы, сразу в четырёх вариантах: десктоп и мобильный, светлая и тёмная. Затем сверял поток со сценарием и записывал ссылку на экраны обратно в колонку UI.</p>
+        <p data-rv>Так возникла сквозная связь: <strong>у каждого требования есть экран, а у каждого экрана — требование</strong>. Когда экран получался неверным, я исправлял причину — формулировку сценария или компонент, — а не макет, и пересобирал. Каждое исправление улучшало систему, а не один экран.</p>
+        <p data-rv>В разработку уходил не набор картинок, а единый пакет: сценарии использования, требования и экраны, связанные между собой. Разработчику не нужно угадывать, к какому правилу относится экран; ответ — в той же строке таблицы.</p>
+      </div>
+      <figure class="cs-fig" data-rv>
+        <picture><source type="image/avif" srcset="../img/case-lending-conf-800.avif 800w, ../img/case-lending-conf-1200.avif 1200w, ../img/case-lending-conf-1600.avif 1600w, ../img/case-lending-conf-2000.avif 2000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 980px) 94vw, min(70vw, 1005px)"><img src="../img/case-lending-conf-1600.webp" alt="Страница «2.2 Use cases» в Confluence: короткое вступление про Earn и Borrow, затем таблица Flows с колонками Section, Flow, Use cases, Page, Mockups и Jira. Строки вроде «Создать новый депозит», «Вывести средства», «Запросить новый заём», «Добавить залог» и «Погасить заём», у каждой код сценария, ссылка на страницу, ссылка на Figma и задача в Jira" width="1600" height="1044" loading="lazy" decoding="async"></source></picture>
+        <figcaption class="mono">Сценарии использования в Confluence: у каждого потока есть ссылки на сценарии, макеты в Figma и задачу в Jira</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h7">
+      <p class="cs-n mono" data-rv>07 — Метрики</p>
+      <div class="cs-body">
+        <h2 id="cl-h7" data-rv>Как мы поймём, что это работает</h2>
+        <p data-rv>Метрики я задал до передачи в разработку, чтобы после запуска обсуждать результат в числах, а не во впечатлениях. Каждая проверяет конкретное дизайн-решение, а главная — доля ликвидаций: если люди теряют залог, интерфейс не справился со своей главной задачей.</p>
+      </div>
+      <div class="cs-tbl" style="--cols:minmax(0,1.15fr) minmax(0,1fr)" role="table" aria-label="Метрики запуска и что проверяет каждая" data-rv>
+        <div class="cs-tr cs-th mono" role="row"><span role="columnheader">Метрика</span><span role="columnheader">Что проверяет</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Доля ликвидаций</b><i class="mono">доля займов, дошедших до ликвидации</i></span><span role="cell" data-l="Что проверяет">Работает ли вся система контроля риска: главная метрика доверия</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Реакция на предупреждение</b><i class="mono">доля тех, кто добавил залог или погасил часть после уведомления</i></span><span role="cell" data-l="Что проверяет">Уведомления в одно касание</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Займы в зелёной зоне</b></span><span role="cell" data-l="Что проверяет">Безопасное значение по умолчанию и шкала запаса прочности</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>TSR</b><i class="mono">доля успешных прохождений сценариев депозита и займа</i></span><span role="cell" data-l="Что проверяет">Понятность калькулятора и сводки перед подтверждением</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Activation rate</b><i class="mono">пользователи Stable.com с первым депозитом или займом за 30 дней</i></span><span role="cell" data-l="Что проверяет">Воспринимается ли кредитование как продолжение покупки и обмена</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Доля обращений</b><i class="mono">обращения в поддержку на 100 открытых позиций</i></span><span role="cell" data-l="Что проверяет">Язык задачи и риск в деньгах: понятен ли продукт без поддержки</span></div>
+        <div class="cs-tr" role="row"><span role="rowheader"><b>Объём депозитов и займов</b></span><span role="cell" data-l="Что проверяет">Бизнес-результат продукта</span></div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h8">
+      <p class="cs-n mono" data-rv>08 — Итог</p>
+      <div class="cs-body">
+        <h2 id="cl-h8" data-rv>Из одной фразы в продукт в разработке</h2>
+        <p data-rv>Кредитование прошло путь от идеи до пакета для разработки, и на каждом шаге я отвечал за решение, а не только за экраны.</p>
+        <ol class="cs-list" data-rv>
+          <li><span class="mono">01</span><div>Выбран стек: Morpho, без смешивания протоколов. Команда избежала двойной интеграции, а пользователи — двух моделей риска</div></li>
+          <li><span class="mono">02</span><div>Разбор конкурентов превратился в три принципа дизайна</div></li>
+          <li><span class="mono">03</span><div>Сценарии вкладчика и заёмщика описаны вместе с крайними случаями</div></li>
+          <li><span class="mono">04</span><div>Каждый сценарий собран в четырёх вариантах и связан со своими требованиями</div></li>
+          <li><span class="mono">05</span><div>Дизайн-система Stable.com получила компоненты для финансового риска, которыми воспользуются следующие продукты</div></li>
+          <li><span class="mono">06</span><div>KPI зафиксированы до запуска</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="cl-h9">
+      <p class="cs-n mono" data-rv>09 — Выводы</p>
+      <div class="cs-body">
+        <h2 id="cl-h9" class="sr-only">Что я вынес</h2>
+        <p class="cs-take" data-rv>Дизайн начинается раньше экранов. Выбор протокола выглядел технической задачей, но был первым UX-решением: протокол задаёт, как пользователь будет думать о своём риске.</p>
+        <p data-rv>Присоединись я на стадии макетов — мы бы рисовали интерфейс поверх двух несовместимых логик.</p>
+        <p data-rv>Во-вторых, в финансовом продукте ясность важнее доходности. Лучшая ставка продаёт первый депозит; понятный риск продаёт второй и десятый.</p>
+        <p data-rv>В-третьих, агенты масштабируют только то, что хорошо описано. Чем точнее сценарий и чем продуманнее система, тем меньше ручной работы и тем ближе макеты к тому, что уходит в продакшн. Роль дизайнера смещается от рисования к решениям — и именно там она приносит больше всего пользы.</p>
+      </div>
+    </section>
+
+    <footer class="cs-end">
+      <button type="button" class="btn btn-back" data-case-close aria-label="Назад к работам"><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M9 5H1M4.4 1.6 1 5l3.4 3.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span><span class="btn-l" data-scramble aria-hidden="true">Назад к работам</span></button>
+      <button type="button" class="btn btn-solid btn-fwd" data-case-next="payment-pages" aria-label="Следующий кейс: Payment Pages"><span class="btn-l" data-scramble aria-hidden="true">Следующий кейс</span><span class="btn-a" aria-hidden="true"><i><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></i></span></button>
+    </footer>
+  </div>
+</article>
+
+<div class="pcur" aria-hidden="true"><canvas></canvas><i class="pg" data-g="dot"></i><i class="pg" data-g="right"><svg viewbox="0 0 10 10"><path d="M1 5h8M5.6 1.6 9 5 5.6 8.4" fill="none" stroke="currentColor" stroke-width=".9"></path></svg></i><i class="pg" data-g="ext"><svg viewbox="0 0 10 10"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width=".9"></path></svg></i><i class="pg" data-g="copy"><svg viewbox="0 0 12 12"><rect x="3.5" y="3.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1"></rect><path d="M1.5 8.5v-7h7" fill="none" stroke="currentColor" stroke-width="1"></path></svg></i><i class="pg" data-g="read"><b></b><b></b><b></b></i></div>
+
+<script src="../assets/site.js"></script>
+
+</body>
+</html>
